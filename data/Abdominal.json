@@ -1,0 +1,18 @@
+{
+  "emqArray": [],
+  "sbaArray": [
+    {
+      "stem": "A 40-year-old man presents with jaundice and progressive abdominal distension. On examination, he has spider naevi and ascites. Which of the following is the most likely underlying diagnosis?",
+      "options": [
+        "Acute viral hepatitis",
+        "Cirrhosis with portal hypertension",
+        "Obstructive jaundice due to choledocholithiasis",
+        "Hepatocellular carcinoma without chronic liver disease",
+        "Right-sided heart failure"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Jaundice, spider naevi, and ascites are characteristic features of decompensated chronic liver disease. Cirrhosis causes hepatic architectural distortion and increased intrahepatic vascular resistance, leading to portal hypertension and ascites. Impaired hepatic function also contributes to jaundice.",
+      "id": "sba-Abdominal-1"
+    }
+  ]
+}

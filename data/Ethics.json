@@ -1,0 +1,18 @@
+{
+  "emqArray": [],
+  "sbaArray": [
+    {
+      "stem": "What are the four core components of medical ethics?",
+      "options": [
+        "Autonomy, beneficence, non-maleficence, justice",
+        "Confidentiality, veracity, fidelity, paternalism",
+        "Duty, utility, rights, virtue",
+        "Paternalism, autonomy, beneficence, justice",
+        "Justice, beneficence, truth-telling, privacy"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The four core principles of medical ethics are autonomy, beneficence, non-maleficence, and justice. They provide a framework for ethical clinical decision-making: respecting patients' choices, promoting their welfare, avoiding harm, and treating people fairly.",
+      "id": "sba-Ethics-1"
+    }
+  ]
+}

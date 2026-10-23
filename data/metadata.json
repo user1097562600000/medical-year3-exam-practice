@@ -1,0 +1,102 @@
+{
+  "Medicine": {
+    "Cardiovascular": {
+      "emq": 0,
+      "sba": 1
+    },
+    "Respiratory": {
+      "emq": 0,
+      "sba": 2
+    },
+    "Abdominal": {
+      "emq": 0,
+      "sba": 1
+    },
+    "Endocrine": {
+      "emq": 0,
+      "sba": 2
+    },
+    "Nervous": {
+      "emq": 0,
+      "sba": 1
+    },
+    "Infection": {
+      "emq": 0,
+      "sba": 0
+    },
+    "Geriatric": {
+      "emq": 0,
+      "sba": 1
+    },
+    "Palliative": {
+      "emq": 0,
+      "sba": 0
+    },
+    "Dermatology": {
+      "emq": 0,
+      "sba": 1
+    },
+    "Ethics": {
+      "emq": 0,
+      "sba": 1
+    },
+    "Rehabilitation": {
+      "emq": 0,
+      "sba": 1
+    }
+  },
+  "Surgery": {
+    "Principles": {
+      "emq": 0,
+      "sba": 10
+    },
+    "Head & Neck": {
+      "emq": 0,
+      "sba": 12
+    },
+    "Breast": {
+      "emq": 0,
+      "sba": 6
+    },
+    "Thorax": {
+      "emq": 0,
+      "sba": 2
+    },
+    "Abdomen": {
+      "emq": 0,
+      "sba": 14
+    },
+    "Pelvic": {
+      "emq": 0,
+      "sba": 5
+    },
+    "Perianal": {
+      "emq": 0,
+      "sba": 2
+    },
+    "Vascular": {
+      "emq": 0,
+      "sba": 7
+    },
+    "Ortho": {
+      "emq": 0,
+      "sba": 0
+    },
+    "ENT": {
+      "emq": 0,
+      "sba": 0
+    },
+    "Maxillofacial": {
+      "emq": 0,
+      "sba": 0
+    },
+    "Eye": {
+      "emq": 0,
+      "sba": 0
+    },
+    "Neuro": {
+      "emq": 0,
+      "sba": 4
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "emqArray": [],
+  "sbaArray": [
+    {
+      "stem": "A 79-year-old patient with Parkinsonism presents to a rehabilitation physician with an abnormal gait. Which of the following is the most appropriate management to improve gait and reduce the risk of falls?",
+      "options": [
+        "Gait and balance training exercises",
+        "Initiate or adjust antiparkinsonian medication alone",
+        "Prolonged bed rest to prevent falls",
+        "Strengthening exercises without gait assessment",
+        "Use a wheelchair for all mobility without assessing walking ability"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Gait and balance training, provided as part of an individualized physiotherapy programme, can improve mobility, balance, and functional ability in patients with Parkinsonism. Antiparkinsonian medication may also need review, but rehabilitation-focused management emphasizes gait training, balance exercises, cueing strategies, and falls prevention.",
+      "id": "sba-Rehabilitation-1"
+    }
+  ]
+}

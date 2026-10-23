@@ -1,0 +1,31 @@
+{
+  "emqArray": [],
+  "sbaArray": [
+    {
+      "stem": "A 42-year-old man is admitted with a deep stab wound to the left lower back. He develops dyspnoea and tachycardia. Examination reveals tracheal deviation to the right and a hyper-resonant left lung field. What is the most likely diagnosis?",
+      "options": [
+        "Laceration of the left renal vein",
+        "Laceration of the left renal vascular pedicle",
+        "Left tension pneumothorax",
+        "Pericardial tamponade",
+        "Perforation of the stomach"
+      ],
+      "correctAnswer": 2,
+      "explanation": "A left tension pneumothorax is the most likely diagnosis. Air accumulates under pressure in the left pleural cavity, compressing the left lung and shifting the mediastinum and trachea to the right. The resulting impaired venous return can cause tachycardia, hypotension, and cardiovascular collapse. Dyspnoea, unilateral hyper-resonance, and contralateral tracheal deviation following penetrating trauma strongly support this diagnosis. Tension pneumothorax is a clinical emergency requiring immediate decompression without waiting for imaging when suspected in an unstable patient.",
+      "id": "sba-Thorax-1"
+    },
+    {
+      "stem": "A 45-year-old man presents with fever, productive cough, and pleuritic chest pain for five days. Examination reveals dullness to percussion, increased vocal resonance, and bronchial breath sounds over the right lower lung field. What is the most likely diagnosis?",
+      "options": [
+        "Chronic obstructive pulmonary disease (COPD)",
+        "Lobar pneumonia",
+        "Pleural effusion",
+        "Pneumothorax",
+        "Pulmonary fibrosis"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Lobar pneumonia causing lung consolidation is the most likely diagnosis. Inflammation fills the alveoli with exudate, making the affected lung tissue denser and improving transmission of vocal sounds. This produces dullness to percussion, increased vocal resonance, and bronchial breath sounds over the consolidated area. Fever, productive cough, and pleuritic chest pain support an acute infectious process.",
+      "id": "sba-Thorax-2"
+    }
+  ]
+}

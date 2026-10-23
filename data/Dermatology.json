@@ -1,0 +1,18 @@
+{
+  "emqArray": [],
+  "sbaArray": [
+    {
+      "stem": "A 68-year-old man presents with a slowly enlarging lesion on his left cheek that has been present for one year. It occasionally bleeds after shaving. On examination, there is a pearly, flesh-coloured papule with a rolled edge and central ulceration. Telangiectasia is visible on the surface. Which of the following is the most likely diagnosis?",
+      "options": [
+        "Actinic keratosis",
+        "Basal cell carcinoma (BCC)",
+        "Malignant melanoma",
+        "Seborrhoeic keratosis",
+        "Squamous cell carcinoma (SCC)"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Basal cell carcinoma classically presents as a slowly growing, pearly papule with rolled edges, central ulceration, and surface telangiectasia, particularly on sun-exposed areas of the face. It may bleed following minor trauma, such as shaving.",
+      "id": "sba-Dermatology-1"
+    }
+  ]
+}

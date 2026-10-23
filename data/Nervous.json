@@ -1,0 +1,18 @@
+{
+  "emqArray": [],
+  "sbaArray": [
+    {
+      "stem": "A 45-year-old man presents to the hospital with weakness of both lower limbs and numbness of the body and limbs below the umbilicus. Neurological examination reveals a definite sensory level. Which of the following anatomical locations is most likely affected?",
+      "options": [
+        "Cerebral hemisphere",
+        "Muscle",
+        "Neuromuscular junction",
+        "Peripheral nerve",
+        "Spinal cord"
+      ],
+      "correctAnswer": 4,
+      "explanation": "A definite sensory level, accompanied by bilateral lower-limb weakness and sensory loss below a particular level of the trunk, strongly suggests a spinal cord lesion. The umbilical region approximately corresponds to the T10 dermatome. Muscle and neuromuscular junction disorders do not cause sensory loss, while peripheral neuropathy usually produces a distal or nerve-distribution pattern rather than a clear truncal sensory level.",
+      "id": "sba-Nervous-1"
+    }
+  ]
+}

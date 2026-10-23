@@ -1,0 +1,83 @@
+{
+  "emqArray": [],
+  "sbaArray": [
+    {
+      "stem": "A young woman presents to the breast clinic with a recently noticed lump in her left breast. On taking her history, which of the following is a strong risk factor for breast malignancy?",
+      "options": [
+        "Habitual alcohol consumption",
+        "Menarche at age 13",
+        "Passive smoking",
+        "Previous excision of a fibroadenoma",
+        "Positive family history of breast cancer"
+      ],
+      "correctAnswer": 4,
+      "explanation": "A positive family history of breast cancer, particularly in a first-degree relative or in multiple relatives, is an important risk factor for breast malignancy. The risk is greater when relatives were diagnosed at a young age or when a pathogenic inherited variant, such as BRCA1 or BRCA2, is present. Alcohol consumption is also a recognised risk factor, but a positive family history is the best answer among these options. Menarche at age 13 is not unusually early, and a previously excised simple fibroadenoma generally does not confer a substantial increase in risk.",
+      "id": "sba-Breast-1"
+    },
+    {
+      "stem": "A young unmarried woman presents to the breast clinic with bilateral breast pain that coincides with her menstrual cycles. Her history and physical examination are unremarkable. Which of the following is the most common cause of mastalgia in this age group?",
+      "options": [
+        "Carcinoma of the breast",
+        "Cyclical nodularity",
+        "Fibroadenoma",
+        "Fibrocystic disease",
+        "Traumatic neurosis"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Cyclical mastalgia is commonly associated with cyclical breast nodularity, reflecting hormonally mediated changes in breast tissue during the menstrual cycle. Pain typically affects both breasts and worsens during the luteal phase before menstruation. Fibrocystic changes may also cause cyclical pain and nodularity, so the terminology overlaps; given the normal examination and clearly cyclical bilateral pain, cyclical nodularity is the likely intended answer.",
+      "id": "sba-Breast-2"
+    },
+    {
+      "stem": "Which of the following is NOT a recognised risk factor for carcinoma of the breast?",
+      "options": [
+        "Alcohol consumption",
+        "Family history of breast cancer",
+        "Consumption of green vegetables",
+        "Use of certain hormone therapies containing oestrogen",
+        "Obesity"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Consumption of green vegetables is not an established risk factor for breast cancer; a diet rich in vegetables is generally part of a healthy dietary pattern. Alcohol consumption, a positive family history, certain oestrogen-containing hormone therapies, and obesity—particularly after menopause—are recognised risk factors. The risk associated with hormone therapy depends on the specific regimen, duration, and whether a progestogen is also used.",
+      "id": "sba-Breast-3"
+    },
+    {
+      "stem": "A 28-year-old woman presents with a lump in her right breast that has been present for six months. She has no other symptoms. On examination, which of the following findings is indicative of breast cancer?",
+      "options": [
+        "Cancer en cuirasse",
+        "Circumferential nipple retraction",
+        "Enlarged right axillary lymph nodes",
+        "Peau d'orange over the lump",
+        "All of the above"
+      ],
+      "correctAnswer": 4,
+      "explanation": "All of the listed findings may indicate breast cancer. Cancer en cuirasse is a form of extensive cutaneous involvement by breast carcinoma, producing a hard, armour-like thickening of the skin. Circumferential nipple retraction may result from tumour-related fibrosis and distortion of the breast ducts. Enlarged axillary lymph nodes may indicate regional lymphatic spread, while peau d'orange results from dermal lymphatic obstruction, causing skin oedema and a characteristic orange-peel appearance. These findings are suspicious but are not individually diagnostic; further assessment and tissue biopsy are required.",
+      "id": "sba-Breast-4"
+    },
+    {
+      "stem": "A 46-year-old married woman presents to a surgeon with blood-stained discharge from her right nipple. Her history and physical examination reveal no other abnormal findings. The discharge arises spontaneously from a single duct. Which of the following is the most common cause of single-duct blood-stained nipple discharge?",
+      "options": [
+        "Breast abscess",
+        "Intraductal papilloma",
+        "Fibroadenoma",
+        "Mastitis",
+        "Traumatic fat necrosis of the breast"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Intraductal papilloma is a common cause of spontaneous, unilateral, blood-stained discharge arising from a single nipple duct. It is a usually benign epithelial growth within a lactiferous duct, often located near the nipple. However, pathological nipple discharge can also result from ductal carcinoma in situ or invasive breast cancer, so a 46-year-old woman requires appropriate breast assessment even if no lump is palpable.",
+      "id": "sba-Breast-5"
+    },
+    {
+      "stem": "A 55-year-old woman presents with persistent bloody discharge from her right nipple for two months, accompanied by recent itching and redness around the nipple. On examination, the nipple appears erythematous and eczematous, with scaly skin changes involving the areola. No discrete breast mass or palpable axillary lymph nodes are found. What is the most likely diagnosis?",
+      "options": [
+        "Breast abscess",
+        "Ductal carcinoma in situ (DCIS)",
+        "Eczema of the nipple",
+        "Intraductal papilloma",
+        "Paget's disease of the breast"
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paget's disease of the breast is the most likely diagnosis because it characteristically presents with persistent unilateral eczematous, erythematous, and scaly changes involving the nipple and areola. Bloody nipple discharge may also occur. An underlying breast malignancy, commonly ductal carcinoma in situ or invasive carcinoma, may be present even when no palpable mass or axillary lymphadenopathy is detected. Diagnosis requires appropriate clinical assessment and biopsy of the affected nipple or skin.",
+      "id": "sba-Breast-6"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "emqArray": [],
+  "sbaArray": [
+    {
+      "stem": "An 82-year-old woman attends a geriatric clinic complaining of recent fatigue and having fallen twice in the past month. Her medical history includes hypertension, osteoarthritis, type 2 diabetes mellitus, and gastro-oesophageal reflux disease. Her current medications include amlodipine, aspirin, metformin, omeprazole, and atorvastatin. Which of the following is the most appropriate management plan?",
+      "options": [
+        "Perform a comprehensive medication review to identify potentially inappropriate medications and contributors to falls",
+        "Continue all current medications without changes",
+        "Discontinue metformin because of its high risk of hypoglycaemia",
+        "Increase the paracetamol dose to relieve joint pain",
+        "Discontinue amlodipine immediately without further assessment"
+      ],
+      "correctAnswer": 0,
+      "explanation": "In an older adult with fatigue and recurrent falls, a comprehensive medication review is appropriate to identify adverse drug effects, drug interactions, orthostatic hypotension, and potentially inappropriate prescribing. Amlodipine may contribute to hypotension in some patients, but its discontinuation should depend on clinical assessment. Metformin alone has a low risk of hypoglycaemia, so it should not automatically be stopped for this reason.",
+      "id": "sba-Geriatric-1"
+    }
+  ]
+}

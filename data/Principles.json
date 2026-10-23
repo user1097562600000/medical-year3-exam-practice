@@ -1,0 +1,135 @@
+{
+  "emqArray": [],
+  "sbaArray": [
+    {
+      "stem": "The term \"surgical crescendo\" describes the escalating process of gathering clinical evidence to establish a surgical diagnosis. Which of the following is NOT a characteristic component of this process?",
+      "options": [
+        "Histopathology",
+        "History taking",
+        "Imaging",
+        "Laboratory investigations",
+        "Goldman cardiac risk index assessment"
+      ],
+      "correctAnswer": 4,
+      "explanation": "History taking, laboratory investigations, imaging, and histopathology can contribute to establishing a surgical diagnosis. The Goldman cardiac risk index is used to assess perioperative cardiac risk rather than to establish the surgical diagnosis itself.",
+      "id": "sba-Principles-1"
+    },
+    {
+      "stem": "The aetiological basis is one of the essential tools used in reaching a clinical diagnosis. Which of the following terms is applied to this purpose?",
+      "options": [
+        "Aetiological filter",
+        "Anatomical filter",
+        "Surgical crescendo",
+        "Surgical filter",
+        "All of the above"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The surgical filter is a systematic framework for narrowing the differential diagnosis of a surgical problem by considering possible aetiological categories, including congenital, acquired, traumatic, infective/inflammatory, metabolic, vascular, degenerative, neoplastic, autoimmune, iatrogenic, and idiopathic causes. The anatomical approach first identifies the site or structure involved, while the surgical crescendo describes the progressive steps of clinical assessment, from history taking and examination through diagnosis and investigations.",
+      "id": "sba-Principles-2"
+    },
+    {
+      "stem": "A 55-year-old man is scheduled for an elective laparoscopic cholecystectomy. During the preoperative consultation, he appears anxious and repeatedly asks whether the surgery is really necessary. Which of the following is the most appropriate initial response by the surgeon?",
+      "options": [
+        "I can refer you to another surgeon if you are not comfortable with my advice.",
+        "If you do not want the surgery, you can cancel it, but it is your responsibility.",
+        "You seem anxious about the surgery. Can you tell me what concerns you the most?",
+        "There is no need to worry; this is a routine procedure.",
+        "This surgery is the best option, and there are no real risks to worry about."
+      ],
+      "correctAnswer": 2,
+      "explanation": "The most appropriate initial response is to acknowledge the patient's anxiety and use an open-ended question to explore his concerns. This demonstrates empathy, encourages communication, and helps identify misunderstandings or fears. The surgeon can then explain the indications, benefits, risks, and alternatives to surgery, supporting informed decision-making without dismissing the patient's concerns or pressuring him.",
+      "id": "sba-Principles-3"
+    },
+    {
+      "stem": "A patient presents with a long-standing discharging sinus over the lower back. Despite multiple courses of antibiotics and regular dressings, the tract fails to heal. Which of the following is the most common cause of persistence of a sinus or fistula?",
+      "options": [
+        "Antibiotic resistance",
+        "Excessive granulation tissue formation",
+        "Improper dressing",
+        "Recurrent infections",
+        "Retained foreign body"
+      ],
+      "correctAnswer": 4,
+      "explanation": "A retained foreign body is a classic cause of a persistent discharging sinus because it acts as a continuing source of inflammation and may sustain infection, preventing the tract from healing. Antibiotic treatment alone will not resolve the problem unless the underlying cause is removed. Other causes include chronic infection, an underlying diseased bone, and an epithelialized tract. The exact most common cause depends on the clinical context, but a retained foreign body is the likely intended answer in this type of surgical question.",
+      "id": "sba-Principles-4"
+    },
+    {
+      "stem": "Aseptic surgery is essential for infection control during surgical procedures. Sterilization is one method of ensuring asepsis. Which of the following best defines sterilization?",
+      "options": [
+        "A process that kills all microorganisms, including bacterial spores",
+        "A process that destroys or removes all microorganisms, including bacterial spores, from inanimate objects",
+        "A process that kills all microorganisms, including spores, except those of Clostridium tetani",
+        "A process that eliminates all microorganisms from the patient's operative site at the time of surgery",
+        "The maintenance of aseptic conditions in the operating theatre"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Sterilization is the validated process used to destroy or remove all forms of microbial life, including bacterial spores, from an item. In surgical practice, it applies to instruments and other suitable inanimate items. Option A describes the general microbial endpoint but does not specify the application to inanimate objects, making option B the most complete answer. Antisepsis reduces or destroys microorganisms on living tissue, while aseptic technique aims to prevent contamination.",
+      "id": "sba-Principles-5"
+    },
+    {
+      "stem": "A nurse is preparing to clean a patient's skin before inserting an intravenous cannula to reduce the microbial load. Which of the following is an antiseptic suitable for use on the skin rather than a disinfectant intended primarily for inanimate surfaces?",
+      "options": [
+        "Chlorhexidine",
+        "Formaldehyde",
+        "Glutaraldehyde",
+        "Phenol",
+        "Sodium hypochlorite"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Chlorhexidine is an antiseptic used on living tissue to reduce the microbial load before procedures such as intravenous cannulation. Formaldehyde and glutaraldehyde are used primarily for specialized disinfection or sterilization of equipment, depending on the formulation and protocol. Phenol is mainly a surface disinfectant and is unsuitable for routine skin antisepsis because of its toxicity and irritant effects. Sodium hypochlorite is commonly used for environmental disinfection. For IV cannulation, use an approved skin antiseptic according to local policy and allow it to dry before puncture.",
+      "id": "sba-Principles-6"
+    },
+    {
+      "correctAnswer": 3,
+      "explanation": "Macrophages are key cells in the inflammatory phase of wound healing. They phagocytose microorganisms, dead cells, and tissue debris, and release cytokines and growth factors that coordinate inflammation and stimulate the proliferative phase. Neutrophils arrive early and provide initial phagocytic defense. Fibroblasts produce extracellular matrix and collagen, keratinocytes re-epithelialize the wound, and myofibroblasts contribute to wound contraction. Interleukins are signaling molecules, not cells.",
+      "id": "sba-Principles-7",
+      "options": [
+        "Fibroblasts",
+        "Interleukins",
+        "Keratinocytes",
+        "Macrophages",
+        "Myofibroblasts"
+      ],
+      "stem": "A 2-year-old girl sustains a lacerated wound around her right shoulder. The wound is primarily closed. Which cell type is primarily responsible for removing debris and initiating the healing process during the inflammatory phase of wound healing?"
+    },
+    {
+      "correctAnswer": 0,
+      "explanation": "Epithelial cells lining the tract prevent its walls from adhering and healing by secondary intention, allowing the sinus to persist. Although retained foreign bodies and necrotic tissue are also recognized causes of persistent sinuses, the question's intended answer is epithelialization.",
+      "id": "sba-Principles-8",
+      "options": [
+        "Epithelialization of the tract",
+        "Foreign body along the sinus",
+        "Malignant changes of the sinus",
+        "Necrotic tissue of the sinus",
+        "Poor dressing care"
+      ],
+      "stem": "A 52-year-old man was admitted with a persistent sinus at the flank following a blast injury 3 months ago. What is the most likely cause for persistence of the sinus?"
+    },
+    {
+      "stem": "Which of the following is not a recognized method of sterilization?",
+      "options": [
+        "Autoclave",
+        "Hot air oven",
+        "Irradiation",
+        "Prolonged exposure to methylated alcohol",
+        "Sporicidal chemicals"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Prolonged exposure to methylated alcohol is not a recognized reliable method of sterilization. Methylated spirits, which generally contain ethanol denatured with additives, are used as disinfectants but do not reliably destroy bacterial spores. Autoclaving, dry heat in a hot air oven, appropriate irradiation methods, and validated sporicidal chemicals can achieve sterilization under suitable conditions.",
+      "id": "sba-Principles-9"
+    },
+    {
+      "stem": "What are the standard physical parameters for sterilization using an autoclave?",
+      "options": [
+        "100°C at 10 psi for 30 minutes",
+        "121°C at 15 lb/sq in for 15 minutes",
+        "134°C at 30 psi for 5 minutes",
+        "140°C at 20 psi for 10 minutes",
+        "110°C at 5 psi for 45 minutes"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The conventional standard autoclave cycle is saturated steam at 121°C and approximately 15 psi gauge pressure for at least 15 minutes, with the exposure time measured after the load reaches the required temperature. Actual cycle requirements depend on the load, packaging, and sterilizer validation.",
+      "id": "sba-Principles-10"
+    }
+  ]
+}

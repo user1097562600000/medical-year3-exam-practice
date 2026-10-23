@@ -1,0 +1,18 @@
+{
+  "emqArray": [],
+  "sbaArray": [
+    {
+      "stem": "A 22-year-old man presents with fever, night sweats, and malaise for 3 weeks. Examination reveals a pansystolic murmur at the cardiac apex. He is an intravenous drug user. Which of the following cardiac structures is most likely affected?",
+      "options": [
+        "Aortic valve",
+        "Mitral valve",
+        "Myocardium",
+        "Pericardium",
+        "Tricuspid valve"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A pansystolic murmur heard best at the cardiac apex suggests mitral regurgitation, indicating mitral valve involvement. However, intravenous drug use classically predisposes to tricuspid valve infective endocarditis, so the clinical clues are potentially conflicting.",
+      "id": "sba-Cardiovascular-1"
+    }
+  ]
+}

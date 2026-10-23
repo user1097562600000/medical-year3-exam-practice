@@ -1,0 +1,70 @@
+{
+  "emqArray": [],
+  "sbaArray": [
+    {
+      "correctAnswer": 3,
+      "explanation": "A painless, firm, irregular intratesticular mass in a young adult is suspicious for a testicular tumour, including a germ-cell tumour. Epididymal cysts are usually smooth, cystic, and located in the epididymis; hydroceles typically transilluminate; testicular torsion usually causes acute pain; and varicoceles feel like a bag of worms.",
+      "id": "sba-Pelvic-1",
+      "options": [
+        "Epididymal cyst",
+        "Hydrocele",
+        "Testicular torsion",
+        "Testicular tumour",
+        "Varicocele"
+      ],
+      "stem": "A 25-year-old man presents with a painless, firm right testicular lump that he noticed two weeks ago. The lump is non-transilluminating, irregular, and feels separate from the epididymis. The scrotum is normal, without signs of inflammation. What is the most likely diagnosis?"
+    },
+    {
+      "stem": "A 55-year-old man with a known right inguinal hernia for two years is admitted because the lump has recently become irreducible and is associated with vomiting. Which of the following is a sign of a strangulated inguinal hernia?",
+      "options": [
+        "Irreducibility",
+        "Negative transillumination test for the lump",
+        "Absent cough impulse",
+        "Reduced bowel movements",
+        "A very tense and tender hernia mass"
+      ],
+      "correctAnswer": 4,
+      "explanation": "A very tense and tender hernia mass is a characteristic sign of strangulation, in which the blood supply to the herniated contents is compromised. Irreducibility and an absent cough impulse can occur in an incarcerated hernia without strangulation. Vomiting and reduced bowel movements suggest intestinal obstruction, which may accompany either incarceration or strangulation.",
+      "id": "sba-Pelvic-2"
+    },
+    {
+      "stem": "A 20-year-old woman presents with intermittent fresh blood per rectum associated with painful defecation. Digital rectal examination is extremely tender. What is the most likely diagnosis?",
+      "options": [
+        "Anal fissure",
+        "Fistula-in-ano",
+        "Haemorrhoids (piles)",
+        "Rectal cancer",
+        "Rectal polyp"
+      ],
+      "correctAnswer": 0,
+      "explanation": "An anal fissure is the most likely diagnosis because it typically causes sharp pain during and after defecation, accompanied by a small amount of fresh red blood. The fissure exposes sensitive anoderm, making digital rectal examination extremely painful. Haemorrhoids usually cause painless bleeding unless complicated by thrombosis or another painful condition.",
+      "id": "sba-Pelvic-3"
+    },
+    {
+      "stem": "A 20-year-old woman presents with intermittent fresh blood per rectum associated with mucoid discharge but no pain during defecation. Which further examination would best help confirm the clinical diagnosis?",
+      "options": [
+        "Abdominal examination",
+        "Anal examination",
+        "Examination of the perineum",
+        "General survey",
+        "Per-rectal examination"
+      ],
+      "correctAnswer": 4,
+      "explanation": "Per-rectal examination may identify a rectal polyp or another rectal lesion that causes intermittent fresh bleeding and mucoid discharge without painful defecation. However, the symptoms alone do not establish a specific diagnosis, and a lesion beyond finger reach may be missed. Proctoscopy or sigmoidoscopy may be needed for definitive visualisation.",
+      "id": "sba-Pelvic-4"
+    },
+    {
+      "stem": "Which of the following is NOT a recognized risk factor for symptomatic hemorrhoids?",
+      "options": [
+        "Chronic constipation",
+        "Pregnancy",
+        "Portal hypertension",
+        "Repeated straining during defecation",
+        "Low dietary fibre intake"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Portal hypertension is classically associated with anorectal varices rather than being an established direct cause of hemorrhoids. Chronic constipation, pregnancy, repeated straining, and low dietary fibre intake are recognized factors associated with symptomatic hemorrhoidal disease.",
+      "id": "sba-Pelvic-5"
+    }
+  ]
+}

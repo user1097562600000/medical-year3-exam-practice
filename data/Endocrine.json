@@ -1,0 +1,31 @@
+{
+  "emqArray": [],
+  "sbaArray": [
+    {
+      "stem": "A 45-year-old woman presents with fatigue, frequent urination, and increased thirst. Her random blood glucose is 230 mg/dL (12.8 mmol/L), and her HbA1c is 7.0%. Which of the following tests best indicates that she has newly diagnosed diabetes mellitus?",
+      "options": [
+        "Fasting blood glucose",
+        "Glycosuria",
+        "HbA1c",
+        "Postprandial blood glucose",
+        "Random blood glucose"
+      ],
+      "correctAnswer": 4,
+      "explanation": "HbA1c reflects average blood glucose over approximately 2–3 months. A value of 6.5% or higher supports the diagnosis of diabetes mellitus when measured using a standardized assay. However, in a symptomatic patient, a random plasma glucose of 200 mg/dL or higher also meets diagnostic criteria. The question is therefore somewhat ambiguous because both HbA1c and random blood glucose support the diagnosis in this case.",
+      "id": "sba-Endocrine-1"
+    },
+    {
+      "stem": "A 55-year-old man with type 2 diabetes mellitus develops sweating, shaking, and palpitations shortly after eating. Which of the following medications is most likely to cause these symptoms?",
+      "options": [
+        "Gliclazide",
+        "Metformin",
+        "Sitagliptin",
+        "Empagliflozin",
+        "Acarbose"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Gliclazide is a sulfonylurea that stimulates insulin secretion from pancreatic beta cells and can cause hypoglycaemia. Sweating, tremor, and palpitations are typical adrenergic symptoms. Metformin, sitagliptin, empagliflozin, and acarbose have a lower risk of hypoglycaemia when used alone. Symptoms occurring shortly after eating may also warrant consideration of other causes.",
+      "id": "sba-Endocrine-2"
+    }
+  ]
+}

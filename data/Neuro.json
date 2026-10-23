@@ -1,0 +1,57 @@
+{
+  "emqArray": [],
+  "sbaArray": [
+    {
+      "stem": "A 60-year-old man fell from a ladder and presented with a GCS of 6. Examination revealed BP 180/60 mmHg, heart rate 46 bpm, and irregular respiration. What clinical syndrome is demonstrated?",
+      "options": [
+        "Cushing's triad",
+        "Neurogenic shock",
+        "Septic shock",
+        "Tension pneumothorax",
+        "Cardiac tamponade"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Cushing's triad consists of hypertension, bradycardia, and irregular respiration. Following severe head trauma with a GCS of 6, these findings strongly suggest raised intracranial pressure, potentially due to an intracranial haematoma or cerebral oedema, with impending brain herniation.",
+      "id": "sba-Neuro-1"
+    },
+    {
+      "stem": "A 22-year-old motorcyclist lost consciousness briefly after an accident, regained full clarity, but became drowsy and unresponsive 2 hours later. Examination showed GCS 8, a dilated pupil, and contralateral hemiparesis. What is the most likely diagnosis?",
+      "options": [
+        "Epidural hematoma",
+        "Cerebral contusion",
+        "Subarachnoid hemorrhage",
+        "Intracranial hemorrhage",
+        "Subdural hematoma"
+      ],
+      "correctAnswer": 0,
+      "explanation": "An epidural hematoma is the most likely diagnosis because the patient has a lucid interval after head trauma, followed by rapid neurological deterioration, an ipsilateral dilated pupil, and contralateral hemiparesis. Epidural hematomas commonly result from middle meningeal artery injury associated with a temporal bone fracture and can rapidly cause raised intracranial pressure and uncal herniation.",
+      "id": "sba-Neuro-2"
+    },
+    {
+      "stem": "A young man involved in a high-speed collision was brought in unconscious. Physical examination revealed periorbital ecchymosis (\"raccoon eyes\"). This is a clinical sign of fractures in which region?",
+      "options": [
+        "Anterior cranial fossa",
+        "Middle cranial fossa",
+        "Posterior cranial fossa",
+        "Mandibular complex",
+        "Cervical spine"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Raccoon eyes, or bilateral periorbital ecchymosis, are a classic sign of a basal skull fracture involving the anterior cranial fossa. Blood tracks into the periorbital tissues, producing bruising around the eyes. This sign may be delayed and is not exclusive to anterior cranial fossa fractures.",
+      "id": "sba-Neuro-3"
+    },
+    {
+      "stem": "A pregnant woman taking an anticonvulsant medication gives birth to a child with a cleft lip and cleft palate. Which drug is most strongly associated with this teratogenic effect?",
+      "options": [
+        "Carbamazepine",
+        "Valproic acid",
+        "Phenytoin",
+        "Phenobarbital",
+        "Lamotrigine"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Phenytoin is classically associated with fetal hydantoin syndrome, which can include craniofacial abnormalities such as cleft lip and cleft palate, growth restriction, hypoplastic nails and distal phalanges, and developmental impairment. Valproic acid is particularly associated with neural tube defects, especially spina bifida.",
+      "id": "sba-Neuro-4"
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "emqArray": [],
+  "sbaArray": [
+    {
+      "stem": "During clinical rounds, a student examines a patient with a neck swelling and is asked to determine whether it is a cyst or a solid tumor. Which of the following findings best supports a cystic rather than a solid swelling on clinical examination?",
+      "options": [
+        "Irregular shape, fixed position, and hard consistency",
+        "Positive slipping sign",
+        "Positive transillumination and fluctuation",
+        "Variation in size with changes in posture",
+        "Tenderness on deep palpation"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Fluctuation suggests fluid within a swelling, while transillumination may support a cystic nature when the fluid and cyst wall allow light to pass through. Neither sign is universally positive in all cysts, and some solid or vascular lesions may also transilluminate. A hard, irregular, fixed swelling is more concerning for a solid lesion. A positive slipping sign is classically associated with a lipoma, while tenderness and postural variation are not reliable general differentiators.",
+      "id": "sba-Head & Neck-1"
+    },
+    {
+      "stem": "A 65-year-old man presents to the outpatient clinic with a non-healing ulcer on the left lateral border of his tongue that has persisted for over two months despite topical treatment. Which part of the ulcer is responsible for its persistent non-healing?",
+      "options": [
+        "Fibrotic base",
+        "Foreign body",
+        "Granulation tissue",
+        "Inflammatory infiltrate",
+        "Necrotic debris"
+      ],
+      "correctAnswer": 0,
+      "explanation": "A fibrotic base may develop in a chronic ulcer because of prolonged inflammation and fibrosis, making the ulcer less likely to heal normally. However, a non-healing ulcer on the lateral border of the tongue in an older adult is suspicious for oral squamous cell carcinoma and requires urgent specialist assessment and biopsy. The wording may refer to a classic description of chronic ulcer pathology, so the intended answer should be checked against the source or teaching material.",
+      "id": "sba-Head & Neck-2"
+    },
+    {
+      "stem": "A 35-year-old woman with a longstanding multinodular goitre (MNG) is concerned about a newly developed nodule in the right lobe of her thyroid gland. Which of the following symptoms in her history would most strongly suggest malignant change?",
+      "options": [
+        "Recent-onset diarrhoea",
+        "Recent-onset dysphagia",
+        "Recent-onset dysphasia",
+        "Recent-onset voice change",
+        "Recent-onset weight gain"
+      ],
+      "correctAnswer": 3,
+      "explanation": "A new, persistent voice change or hoarseness may indicate involvement of the recurrent laryngeal nerve by an invasive thyroid malignancy and is an important red flag. Dysphagia may also occur with compression or invasion of adjacent structures, but it is less specific. Dysphasia refers to impaired language function, not difficulty swallowing. Diarrhoea and weight gain are not typical indicators of malignant transformation. A new thyroid nodule or suspicious change in a multinodular goitre warrants clinical assessment, thyroid ultrasound, and further investigation as indicated.",
+      "id": "sba-Head & Neck-3"
+    },
+    {
+      "stem": "A 40-year-old woman presents with a gradually enlarging, painless swelling in the anterior neck. She has no difficulty breathing or swallowing. On examination, the swelling moves upwards on swallowing and consists of a nodule in the right thyroid lobe, which is also enlarged. What is the most appropriate clinical term for this condition?",
+      "options": [
+        "Dominant nodule in a multinodular goitre",
+        "Goitre",
+        "Multinodular goitre",
+        "Simple goitre",
+        "Solitary thyroid nodule"
+      ],
+      "correctAnswer": 0,
+      "explanation": "A dominant nodule is a discrete, clinically prominent nodule within an enlarged thyroid gland, particularly when the gland has other nodular changes. However, the stem does not explicitly describe multiple nodules elsewhere in the thyroid. If only one nodule is present in the right lobe and the rest of the gland is normal, 'solitary thyroid nodule' would be more appropriate. Ultrasound is needed to determine whether the gland is multinodular and to characterize the lesion; the clinical description alone does not establish the underlying pathology.",
+      "id": "sba-Head & Neck-4"
+    },
+    {
+      "stem": "A 24-year-old man presents to the on-call surgeon with swelling in the left posterior triangle of the neck. On examination, multiple lymph nodes are palpable in both posterior triangles. Which of the following findings is most characteristic of tuberculous lymphadenitis?",
+      "options": [
+        "Hard consistency of all lymph nodes",
+        "Local warmth over the affected lymph nodes",
+        "Matted lymph nodes of uniform consistency",
+        "Matted lymph nodes with varying consistency, including soft, firm, or cystic areas",
+        "Marked tenderness of all lymph nodes"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Tuberculous cervical lymphadenitis classically causes matted lymph nodes that may have varying consistency as the disease progresses. Nodes may initially be firm and painless, then undergo caseation and liquefaction, producing soft or fluctuant areas; cold abscesses and sinus formation may develop. Matted nodes alone are not specific to tuberculosis, and clinical findings must be interpreted alongside investigations such as lymph node aspiration or biopsy with appropriate microbiological testing.",
+      "id": "sba-Head & Neck-5"
+    },
+    {
+      "stem": "A middle-aged woman presents to the surgical clinic with a gradually enlarging swelling around her right ear. The swelling is mobile and extends anterior, inferior, and posterior to the ear. There are no associated symptoms. From which anatomical structure does the swelling most likely originate?",
+      "options": [
+        "Ramus of the right mandible",
+        "Right parotid gland",
+        "Right preauricular lymph node",
+        "Right subcutaneous fat",
+        "Right mastoid process"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The parotid gland lies anterior and inferior to the ear and extends posteriorly toward the mastoid region and angle of the mandible. A gradually enlarging, mobile swelling in this distribution is consistent with a parotid gland lesion. The exact diagnosis cannot be established from location alone; clinical examination and ultrasound, with further assessment as indicated, help characterize the swelling.",
+      "id": "sba-Head & Neck-6"
+    },
+    {
+      "stem": "A middle-aged woman presents to the surgical clinic with a gradually enlarging swelling around her right ear. The swelling is not associated with any other symptoms. Examination reveals a mobile swelling in front of, below, and behind the right ear, suggesting that it originates from the right parotid gland. Which of the following is the most important clinical sign suggesting malignancy?",
+      "options": [
+        "Consistency of the lump",
+        "Increased temperature over the lump",
+        "Tenderness on deep palpation of the lump",
+        "Facial nerve palsy",
+        "Evidence of parotid duct stones"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Facial nerve palsy is an important red flag for malignancy in a parotid gland mass because a malignant tumour may invade or compress the facial nerve. Other concerning features include rapid growth, fixation to surrounding tissues, skin involvement, and cervical lymphadenopathy. Consistency may raise suspicion but is less specific. Increased temperature and tenderness may suggest inflammation or infection, while parotid duct stones typically cause obstructive symptoms such as pain and swelling during meals.",
+      "id": "sba-Head & Neck-7"
+    },
+    {
+      "stem": "On the third day after total thyroidectomy, a patient becomes restless and develops spasms of the fingers and feet. Trousseau sign is positive. Which anatomical structure was most likely injured during surgery?",
+      "options": [
+        "Carotid artery",
+        "Larynx",
+        "Parathyroid glands",
+        "Recurrent laryngeal nerve",
+        "Thymus"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The most likely cause is injury to or accidental removal of the parathyroid glands during thyroidectomy, resulting in reduced parathyroid hormone (PTH) secretion and hypocalcaemia. Low serum calcium increases neuromuscular excitability, causing muscle spasms and a positive Trousseau sign. Symptoms commonly develop within the first few days after surgery. Serum calcium, phosphate, magnesium, and PTH should be assessed, and symptomatic hypocalcaemia requires prompt treatment.",
+      "id": "sba-Head & Neck-8"
+    },
+    {
+      "stem": "The thyroid gland is an essential metabolic organ. Which of the following cells produces thyroid hormones?",
+      "options": [
+        "APUD cells",
+        "Follicular cells",
+        "Lymph cells",
+        "Parafollicular C cells",
+        "Thymic cells"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Thyroid follicular cells synthesize and secrete thyroxine (T4) and triiodothyronine (T3), the hormones that regulate basal metabolic rate, growth, development, and thermogenesis. Parafollicular C cells secrete calcitonin, which is involved in calcium regulation.",
+      "id": "sba-Head & Neck-9"
+    },
+    {
+      "stem": "Iodine deficiency can lead to enlargement of the thyroid gland. Which of the following is an example of an iodine-deficiency thyroid disorder?",
+      "options": [
+        "Colloid goitre",
+        "Inflammatory goitre",
+        "Neoplastic goitre",
+        "Simple thyroid cyst",
+        "Toxic adenoma"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Colloid goitre can develop in response to iodine deficiency. Reduced iodine availability decreases thyroid hormone synthesis, leading to increased TSH stimulation and thyroid follicular cell growth. As the gland adapts, follicles may accumulate colloid and enlarge, producing a goitre. Colloid goitre is not exclusively caused by iodine deficiency, but it is the best answer among these options.",
+      "id": "sba-Head & Neck-10"
+    },
+    {
+      "stem": "A goiter is typically located in which anatomical region of the neck?",
+      "options": [
+        "Anterior triangle",
+        "Carotid triangle",
+        "Posterior triangle",
+        "Submandibular fossa",
+        "Submental triangle"
+      ],
+      "correctAnswer": 0,
+      "explanation": "A goiter is an enlargement of the thyroid gland, which lies in the anterior part of the neck, deep to the infrahyoid muscles and anterior to the trachea. Therefore, it is typically located in the anterior triangle of the neck.",
+      "id": "sba-Head & Neck-11"
+    },
+    {
+      "stem": "Following a total thyroidectomy, a patient exhibits hoarseness of voice. Which anatomical nerve is most commonly injured?",
+      "options": [
+        "External laryngeal nerve",
+        "Recurrent laryngeal nerve",
+        "Superior laryngeal nerve",
+        "Hypoglossal nerve",
+        "Accessory nerve"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The recurrent laryngeal nerve is the most likely nerve injured when hoarseness develops after thyroidectomy. It supplies all intrinsic muscles of the larynx except the cricothyroid muscle and provides sensory innervation below the vocal folds. Injury can cause vocal cord paralysis and hoarseness; bilateral injury may cause serious airway obstruction.",
+      "id": "sba-Head & Neck-12"
+    }
+  ]
+}

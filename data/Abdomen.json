@@ -1,0 +1,187 @@
+{
+  "emqArray": [],
+  "sbaArray": [
+    {
+      "stem": "A middle-aged man is admitted to the surgical ward with sudden-onset epigastric pain following alcohol consumption. Which of the following is a specific clinical sign of peritonitis?",
+      "options": [
+        "Cullen's sign",
+        "Distorted umbilicus",
+        "Murphy's sign",
+        "Rectus muscle rigidity",
+        "Tanyol's sign"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Rectus muscle rigidity is the best answer among the options because involuntary abdominal muscle guarding can occur when the parietal peritoneum is inflamed. However, rigidity is not specific to peritonitis and may be absent in some patients. Cullen's sign is periumbilical bruising associated with intra-abdominal or retroperitoneal bleeding, including severe pancreatitis. Murphy's sign suggests acute cholecystitis. 'Tanyol's sign' is not a commonly recognised standard clinical sign and may reflect a spelling error in the source.",
+      "id": "sba-Abdomen-1"
+    },
+    {
+      "stem": "A 68-year-old man with a history of hypertension and smoking presents with sudden-onset, severe abdominal pain radiating to his back, described as tearing in nature. On examination, he is hypotensive and tachycardic, with an irregular pulse. A pulsatile abdominal mass is palpable. What is the most likely diagnosis?",
+      "options": [
+        "Acute mesenteric ischaemia",
+        "Acute pancreatitis",
+        "Ruptured abdominal aortic aneurysm (AAA)",
+        "Perforated peptic ulcer",
+        "Renal colic"
+      ],
+      "correctAnswer": 2,
+      "explanation": "A ruptured abdominal aortic aneurysm is the most likely diagnosis because the patient has sudden severe abdominal and back pain, hypotension, tachycardia, and a palpable pulsatile abdominal mass. Older age, smoking, and hypertension are important risk factors for AAA. This is a life-threatening vascular emergency requiring immediate resuscitation and urgent vascular surgical assessment. The original option 'dissecting abdominal aortic aneurysm' is imprecise: rupture of an AAA and aortic dissection are distinct conditions, although they can coexist.",
+      "id": "sba-Abdomen-2"
+    },
+    {
+      "stem": "A patient presents to the surgical outpatient department with a painful mass in the right hypochondrium. Which of the following features assessed by the rising test can help differentiate an intraperitoneal mass from an extraperitoneal mass?",
+      "options": [
+        "Disappearance of the mass on rising",
+        "Lobulation of the mass on rising",
+        "Peristalsis within the mass on rising",
+        "Rectus divarication on rising",
+        "All of the above"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The likely intended answer is disappearance of the mass on rising. In the traditional clinical examination, a mass that becomes less prominent or disappears when the patient raises the head or shoulders may be associated with an intraperitoneal origin, whereas an abdominal wall mass often remains palpable and may become more prominent as the rectus muscles contract. However, the rising test is not a universally reliable method for distinguishing all intraperitoneal from extraperitoneal masses; the Carnett test is more specifically used to assess whether abdominal pain arises from the abdominal wall.",
+      "id": "sba-Abdomen-3"
+    },
+    {
+      "stem": "A patient presents to the surgical outpatient department with a painful mass in the left hypochondrium. Which of the following examination findings helps differentiate an enlarged spleen from an enlarged left kidney?",
+      "options": [
+        "A palpable upper margin on attempting the insinuation test",
+        "A bruit heard over the mass",
+        "Gurgling sounds heard over the mass",
+        "Notches along the medial border of the mass",
+        "All of the above"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Notches along the anterior border of a palpable mass are characteristic of an enlarged spleen and help distinguish it from an enlarged kidney. The spleen typically enlarges inferomedially from the left hypochondrium and has one or more palpable notches. An enlarged kidney usually has a smoother surface and may be ballotable. A palpable upper border is generally absent in splenomegaly, whereas the upper pole of an enlarged kidney may sometimes be difficult to define; however, the insinuation test is not as characteristic as splenic notching.",
+      "id": "sba-Abdomen-4"
+    },
+    {
+      "stem": "A 40-year-old woman is admitted with recurrent biliary colic. Her current episode is associated with intermittent fever and jaundice. Which of the following historical features most strongly suggests obstruction to bile flow?",
+      "options": [
+        "Reduced appetite",
+        "Reduced urine output",
+        "Pale stools and dark-coloured urine",
+        "Pale stools, itching, and dark-coloured urine",
+        "Watery stools"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Pale stools, pruritus, and dark-coloured urine strongly suggest obstructive jaundice. When bile flow into the intestine is obstructed, less conjugated bilirubin reaches the bowel, reducing stercobilin formation and making stools pale. Conjugated bilirubin accumulates in the blood and is excreted in urine, making it dark. Retention of bile constituents contributes to itching. In this patient, fever, jaundice, and biliary pain also raise concern for acute cholangitis due to biliary obstruction.",
+      "id": "sba-Abdomen-5"
+    },
+    {
+      "stem": "A 53-year-old man presents with painless jaundice, pale stools, and dark urine over the past week. Ultrasound confirms dilatation of the biliary tree. What is the primary reason for pale stools in obstructive jaundice?",
+      "options": [
+        "Excess bile salt excretion",
+        "Increased haemoglobin breakdown",
+        "Increased urinary excretion of bilirubin",
+        "Increased conjugation of bilirubin in hepatocytes",
+        "Reduced urobilinogen formation and stercobilin excretion in the intestines"
+      ],
+      "correctAnswer": 4,
+      "explanation": "Obstruction of bile flow prevents sufficient conjugated bilirubin from reaching the intestine. Consequently, intestinal bacteria produce less urobilinogen, and less stercobilin—the pigment responsible for the normal brown colour of stool—is formed. The stools therefore become pale or clay-coloured. Conjugated bilirubin can enter the bloodstream and be excreted by the kidneys, causing dark urine.",
+      "id": "sba-Abdomen-6"
+    },
+    {
+      "stem": "An elderly man is admitted with progressive jaundice and pale stools of five months' duration. On clinical examination, which of the following findings would suggest malignant obstructive jaundice?",
+      "options": [
+        "Deep jaundice",
+        "Enlarged gallbladder",
+        "Intercostal tenderness over the liver",
+        "Murphy's sign",
+        "Scratches over the lower abdomen"
+      ],
+      "correctAnswer": 1,
+      "explanation": "An enlarged, palpable gallbladder in a patient with painless progressive obstructive jaundice suggests malignant obstruction of the distal biliary tract, such as carcinoma of the head of the pancreas. This is associated with Courvoisier's sign, in which a palpable gallbladder with jaundice makes malignant obstruction more likely than gallstone disease. However, this finding is suggestive rather than diagnostic.",
+      "id": "sba-Abdomen-7"
+    },
+    {
+      "stem": "An elderly woman is admitted with persistent, progressive jaundice and features of biliary obstruction. On examination, she appears pale and has a palpable gallbladder. What is the most likely diagnosis?",
+      "options": [
+        "Carcinoma of the head of the pancreas",
+        "Cholestatic viral hepatitis",
+        "Common bile duct stones",
+        "Mirizzi syndrome",
+        "Worms in the common bile duct"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Carcinoma of the head of the pancreas can gradually obstruct the distal common bile duct, causing progressive obstructive jaundice and a distended, palpable gallbladder. This presentation is consistent with Courvoisier's sign, which favours malignant obstruction over chronic gallstone disease. Pallor may indicate anaemia associated with malignancy or chronic illness, although it is not specific.",
+      "id": "sba-Abdomen-8"
+    },
+    {
+      "stem": "On abdominal examination, which of the following findings confirms the permanent nature of a colostomy?",
+      "options": [
+        "Single opening with a closed anal opening",
+        "Single opening with an intact anorectum",
+        "Two openings connected by mucosa",
+        "Two openings separated by the abdominal wall with an intact anorectum",
+        "Two openings with a bridge"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The intended answer is a single colostomy opening with a closed anal opening, suggesting that the distal bowel has been excluded or removed and the stoma is intended to be permanent. However, stoma appearance alone cannot definitively confirm permanence. A single-barrel end colostomy may be temporary or permanent, and the anal opening may remain anatomically present even when it is not functional. Operative records and the underlying surgical anatomy are needed for confirmation.",
+      "id": "sba-Abdomen-9"
+    },
+    {
+      "stem": "A 62-year-old woman is admitted with intestinal obstruction due to carcinoma of the rectosigmoid junction. Which of the following is NOT a complication of a colostomy?",
+      "options": [
+        "Bleeding from the stoma",
+        "Colostomy retraction",
+        "Diarrhoea",
+        "Parastomal herniation",
+        "Short bowel syndrome"
+      ],
+      "correctAnswer": 4,
+      "explanation": "Short bowel syndrome is not a usual complication of colostomy formation. It occurs when extensive small-intestinal resection leaves insufficient functional bowel for adequate nutrient and fluid absorption. Bleeding, retraction, parastomal hernia, and altered stool consistency or diarrhoea can occur in patients with a colostomy.",
+      "id": "sba-Abdomen-10"
+    },
+    {
+      "stem": "A 28-year-old man presents with haematemesis and melaena and is diagnosed with hypovolaemic shock. Which of the following is NOT a typical cause of both haematemesis and melaena?",
+      "options": [
+        "Acute gastric erosions",
+        "Bleeding duodenal ulcer",
+        "Colonic diverticulosis",
+        "Mallory–Weiss tear",
+        "Ruptured oesophageal varices"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Colonic diverticulosis commonly causes lower gastrointestinal bleeding, which typically presents as painless haematochezia. Although brisk upper gastrointestinal bleeding can cause haematochezia, and right-sided colonic bleeding can occasionally produce dark stools, colonic diverticulosis is not a typical cause of haematemesis. The other options are causes of upper gastrointestinal bleeding that may produce haematemesis and melaena.",
+      "id": "sba-Abdomen-11"
+    },
+    {
+      "stem": "A 30-year-old man with a history of alcohol misuse presents with repeated haematemesis over six hours, followed by melaena and unstable vital signs. He had a similar episode six months ago that required endoscopic intervention. Which diagnosis best describes his current condition?",
+      "options": [
+        "Haematemesis and melaena",
+        "Haemorrhagic shock due to haematemesis and melaena",
+        "Haemorrhagic shock due to haematemesis and melaena from alcoholic liver disease",
+        "Haemorrhagic shock due to haematemesis and melaena secondary to ruptured oesophageal varices",
+        "Hypovolaemic shock due to haematemesis and melaena"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The recurrent, severe upper gastrointestinal bleeding in a man with alcohol misuse and a previous episode requiring endoscopic intervention suggests ruptured oesophageal varices, particularly if chronic liver disease and portal hypertension are present. Variceal rupture can cause massive blood loss and haemorrhagic, or hypovolaemic, shock. However, the source does not explicitly establish cirrhosis or varices, so this is the most likely intended answer rather than a confirmed diagnosis.",
+      "id": "sba-Abdomen-12"
+    },
+    {
+      "stem": "A 55-year-old man presented with burning epigastric pain for six months, worse at night and relieved by food intake. What is the most likely cause?",
+      "options": [
+        "Cholelithiasis",
+        "Peritonitis",
+        "Gastric cancer",
+        "Gastroesophageal reflux disease (GERD)",
+        "Peptic ulcer disease"
+      ],
+      "correctAnswer": 4,
+      "explanation": "Peptic ulcer disease is the most likely diagnosis. Burning epigastric pain that is worse at night and relieved by food is a classic pattern associated with a duodenal ulcer. However, symptoms alone cannot reliably distinguish duodenal from gastric ulcers or confirm peptic ulcer disease.",
+      "id": "sba-Abdomen-13"
+    },
+    {
+      "stem": "A patient presents with classic \"hunger pain\" relieved by food intake. Which of the following conditions is most characteristically associated with this symptom?",
+      "options": [
+        "Carcinoma of the stomach",
+        "Esophageal varices",
+        "Peptic ulcer disease",
+        "Gastric erosion",
+        "Mallory-Weiss tear"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Peptic ulcer disease, particularly a duodenal ulcer, is classically associated with hunger pain that improves temporarily after eating. Food can buffer gastric acid, reducing irritation of the ulcerated duodenal mucosa. This symptom pattern is suggestive but is not sufficiently reliable to confirm the diagnosis or distinguish ulcer location.",
+      "id": "sba-Abdomen-14"
+    }
+  ]
+}

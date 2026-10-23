@@ -1,0 +1,96 @@
+{
+  "emqArray": [],
+  "sbaArray": [
+    {
+      "stem": "A young adult man presents with an acutely painful right leg and paresis following recent leg massage therapy. What is the most likely diagnosis?",
+      "options": [
+        "Acute flaccid paralysis",
+        "Acute limb ischaemia",
+        "Gangrene",
+        "Intermittent claudication",
+        "Rest pain"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Acute limb ischaemia is the most likely diagnosis because sudden limb pain accompanied by paresis suggests critically reduced arterial perfusion with possible neuromuscular dysfunction. Recent massage may be a temporal association, but it does not establish the cause. Paresis is a particularly concerning sign of a threatened limb and requires immediate vascular assessment.",
+      "id": "sba-Vascular-1"
+    },
+    {
+      "stem": "A 35-year-old male smoker presents with intermittent calf cramps while walking. Which description most strongly supports intermittent claudication of arterial origin?",
+      "options": [
+        "Calf pain triggered by cold weather and relieved by warmth",
+        "Calf pain triggered by walking and relieved by analgesics",
+        "Calf pain triggered by walking and relieved by rest",
+        "Calf pain triggered by walking, associated with skin colour changes or coldness, and relieved by rest",
+        "Calf pain present from the first step, worsening with walking, and relieved by rest"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Option D is the intended answer because exercise-induced calf pain relieved by rest, together with skin colour changes or limb coldness, supports an arterial cause such as peripheral arterial disease. Reduced arterial perfusion limits oxygen delivery to exercising muscles, producing cramping pain. The additional vascular findings support the diagnosis, although they are not required for classic intermittent claudication.",
+      "id": "sba-Vascular-2"
+    },
+    {
+      "stem": "A 45-year-old woman presents with bilateral varicose veins and aching in the lower legs. Duplex ultrasound confirms reflux in the perforating veins. Which perforator group is most constant and clinically significant in the development of varicose veins?",
+      "options": [
+        "Cockett's perforators",
+        "Dodd's perforators",
+        "Hunter's perforators",
+        "Perforators of the foot",
+        "Posterior tibial perforators"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Cockett's perforators are the intended answer. They connect the posterior arch vein and other superficial veins of the medial lower leg to the deep posterior tibial venous system. Incompetence allows blood to flow abnormally from the deep to the superficial veins, contributing to venous hypertension, varicosities, and skin changes around the medial ankle. The wording about being the 'most constant' perforators can vary between anatomical and clinical references.",
+      "id": "sba-Vascular-3"
+    },
+    {
+      "stem": "A 45-year-old woman presents with an unhealed ulcer around the left medial malleolus and varicose veins along the great saphenous vein. Which of the following is NOT a recognised complication of varicose veins?",
+      "options": [
+        "Deep vein thrombosis",
+        "Lipodermatosclerosis",
+        "Skin pigmentation",
+        "Venous skin ulcers",
+        "Superficial thrombophlebitis"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The expected answer is deep vein thrombosis (DVT), as the other options are classic complications of chronic superficial venous insufficiency associated with varicose veins. However, the wording requires caution: DVT can coexist with varicose veins, and studies report an association between varicose veins and increased DVT risk. DVT is not usually classified as a direct local complication of uncomplicated varicose veins.",
+      "id": "sba-Vascular-4"
+    },
+    {
+      "stem": "A middle-aged woman with diabetes mellitus presents with blackish discolouration of her right great toe. Which physical examination finding is essential for determining the vascular cause?",
+      "options": [
+        "Abnormal gait",
+        "Abnormal skin patches of the legs",
+        "Arterial pulses of the feet and ankles",
+        "Lymphoedema of the legs",
+        "Varicose veins of the legs"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Examination of the arterial pulses in the feet and ankles is essential when assessing black discolouration of a toe in a patient with diabetes. Reduced or absent pulses suggest peripheral arterial disease and impaired tissue perfusion, which can lead to ischaemia and gangrene. However, palpable pulses do not completely exclude peripheral arterial disease, particularly in diabetes, where arterial calcification may make the ankle–brachial pressure index falsely elevated.",
+      "id": "sba-Vascular-5"
+    },
+    {
+      "stem": "A 68-year-old man with diabetes mellitus presents with a non-healing ulcer at the tip of his toe, burning pain, absent pedal pulses, dusky skin, and calf muscle paresis. What is the most likely diagnosis?",
+      "options": [
+        "Chronic venous insufficiency",
+        "Acute limb gangrene",
+        "Diabetic neuropathic ulcer",
+        "Cellulitis",
+        "Deep vein thrombosis"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Acute limb gangrene is the intended diagnosis given the dusky skin, absent pedal pulses, and muscle paresis, which indicate severe limb ischaemia with threatened tissue viability. Diabetes and the non-healing toe ulcer suggest underlying peripheral arterial disease.",
+      "id": "sba-Vascular-6"
+    },
+    {
+      "stem": "An adult woman presents with a skin ulcer at the medial malleolus, tortuous swelling along the left great saphenous vein, and leg heaviness that worsens on standing. What is the most likely underlying condition?",
+      "options": [
+        "Arterial insufficiency ulcer",
+        "Deep vein thrombosis",
+        "Neuropathic ulcer",
+        "Varicose veins with venous ulceration",
+        "Lymphedema"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Varicose veins with venous ulceration are the most likely diagnosis. Tortuous dilatation of the great saphenous vein indicates varicose veins, while leg heaviness worsened by prolonged standing and an ulcer at the medial malleolus are characteristic of chronic venous hypertension caused by venous valve incompetence.",
+      "id": "sba-Vascular-7"
+    }
+  ]
+}

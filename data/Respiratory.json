@@ -1,0 +1,31 @@
+{
+  "emqArray": [],
+  "sbaArray": [
+    {
+      "stem": "A patient presents with suspected pneumonia. Which of the following findings indicates lung consolidation rather than bronchitis?",
+      "options": [
+        "Bronchial breath sounds",
+        "Coarse crackles that clear with coughing",
+        "Diffuse expiratory wheezing",
+        "Reduced vesicular breath sounds",
+        "Stony dullness on percussion"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Bronchial breath sounds heard over a peripheral lung field suggest consolidation because alveolar filling transmits high-frequency sounds from the larger airways more effectively. In bronchitis, coarse crackles may clear with coughing and diffuse wheezing may occur. Stony dullness on percussion is characteristic of pleural effusion rather than consolidation.",
+      "id": "sba-Respiratory-1"
+    },
+    {
+      "stem": "A 24-year-old woman presents with a 3-day history of high fever, productive cough with rusty sputum, right-sided pleuritic chest pain, and chills. On examination, her temperature is 39°C, respiratory rate is 24 breaths/min, and bronchial breath sounds with crackles are heard over the right lower lung zone. Chest X-ray shows right lower lobe consolidation. Which of the following is the most likely causative organism?",
+      "options": [
+        "Chlamydia pneumoniae",
+        "Haemophilus influenzae",
+        "Mycoplasma pneumoniae",
+        "Streptococcus pneumoniae",
+        "Legionella pneumophila"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Streptococcus pneumoniae is the classic cause of community-acquired lobar pneumonia. The acute onset of high fever, chills, productive cough with rusty sputum, pleuritic chest pain, and lobar consolidation strongly supports pneumococcal pneumonia. Legionella may cause severe pneumonia but is more often associated with features such as gastrointestinal symptoms, confusion, and hyponatraemia.",
+      "id": "sba-Respiratory-2"
+    }
+  ]
+}
