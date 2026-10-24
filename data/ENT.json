@@ -1,4 +1,31 @@
 {
   "emqArray": [],
-  "sbaArray": []
+  "sbaArray": [
+    {
+      "stem": "A middle-aged man with a long history of smoking presents with persistent hoarseness of voice for several weeks. On examination, a suspicious lesion is seen on the larynx. What is the most likely diagnosis?",
+      "options": [
+        "Chronic laryngitis",
+        "Laryngeal papilloma",
+        "Laryngeal carcinoma",
+        "Pharyngeal carcinoma",
+        "Vocal cord polyp"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Laryngeal carcinoma is the most likely diagnosis in a chronic smoker with persistent hoarseness and a suspicious laryngeal lesion. Tobacco smoking is a major risk factor, and hoarseness may be an early symptom when the vocal cords are involved. Diagnosis requires laryngoscopic assessment and biopsy.",
+      "id": "sba-ENT-1"
+    },
+    {
+      "stem": "What is the most appropriate initial management for an uncomplicated traumatic tympanic membrane perforation without evidence of infection or serious associated injury?",
+      "options": [
+        "Immediate surgical tympanoplasty in all cases",
+        "Keep the ear dry and observe for spontaneous healing",
+        "Irrigate the external auditory canal with water",
+        "Prescribe routine oral antibiotics for every patient",
+        "Perform immediate myringotomy"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Most uncomplicated traumatic tympanic membrane perforations heal spontaneously. Initial management involves keeping the ear dry, avoiding ear irrigation and instrumentation, and arranging follow-up to assess healing and hearing. Antibiotics are not routinely required unless infection or contamination warrants treatment. Persistent perforations may require surgical repair.",
+      "id": "sba-ENT-2"
+    }
+  ]
 }

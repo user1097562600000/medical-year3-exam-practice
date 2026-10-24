@@ -182,6 +182,58 @@
       "correctAnswer": 2,
       "explanation": "Peptic ulcer disease, particularly a duodenal ulcer, is classically associated with hunger pain that improves temporarily after eating. Food can buffer gastric acid, reducing irritation of the ulcerated duodenal mucosa. This symptom pattern is suggestive but is not sufficiently reliable to confirm the diagnosis or distinguish ulcer location.",
       "id": "sba-Abdomen-14"
+    },
+    {
+      "stem": "A 58-year-old man presents with a 5-month history of progressive jaundice. On examination, his gallbladder is palpable and non-tender. Which of the following conditions is least consistent with Courvoisier's law?",
+      "options": [
+        "Carcinoma of the head of the pancreas",
+        "Periampullary carcinoma",
+        "Distal cholangiocarcinoma",
+        "Chronic pancreatitis",
+        "Ampullary carcinoma"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Courvoisier's law states that in a patient with jaundice, a palpable, non-tender gallbladder is more suggestive of malignant extrahepatic biliary obstruction than gallstone disease. Chronic pancreatitis can cause distal common bile duct obstruction, but the gallbladder may be fibrotic from previous inflammation and therefore less likely to become distended and palpable.",
+      "id": "sba-Abdomen-15"
+    },
+    {
+      "stem": "Which of the following is NOT a typical cause of surgical jaundice?",
+      "options": [
+        "Carcinoma of the head of the pancreas",
+        "Choledocholithiasis",
+        "Carcinoma of the extrahepatic bile duct",
+        "Benign biliary stricture",
+        "Haemolytic jaundice"
+      ],
+      "correctAnswer": 4,
+      "explanation": "Surgical jaundice usually refers to jaundice caused by extrahepatic biliary obstruction, which may require an endoscopic or surgical intervention. Haemolytic jaundice results from increased red blood cell destruction, producing predominantly unconjugated hyperbilirubinaemia rather than mechanical biliary obstruction.",
+      "id": "sba-Abdomen-16"
+    },
+    {
+      "stem": "A 45-year-old man presents with haematemesis and melaena after taking NSAIDs for a knee injury. Which of the following is the most likely underlying cause?",
+      "options": [
+        "Oesophageal varices",
+        "Acute gastric erosions",
+        "Carcinoma of the stomach",
+        "Mallory–Weiss tear",
+        "Acute pancreatitis"
+      ],
+      "correctAnswer": 1,
+      "explanation": "NSAIDs reduce gastric mucosal protection by inhibiting prostaglandin synthesis, predisposing to acute gastric erosions and upper gastrointestinal bleeding. Haematemesis and melaena indicate possible upper GI bleeding. NSAID-associated peptic ulcer disease is also an important differential diagnosis, and endoscopy may be needed to distinguish erosions from ulcers.",
+      "id": "sba-Abdomen-17"
+    },
+    {
+      "stem": "A 26-year-old woman presents with a 6-month history of chronic bloody diarrhoea, abdominal pain and tenesmus. She has no history of recent travel or antibiotic use. Investigations suggest continuous inflammation extending from the rectum proximally into the colon. What is the most likely diagnosis?",
+      "options": [
+        "Crohn's disease",
+        "Infective colitis",
+        "Irritable bowel syndrome",
+        "Ulcerative colitis",
+        "Ischaemic colitis"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Ulcerative colitis is a chronic inflammatory bowel disease characterised by continuous mucosal inflammation that begins in the rectum and extends proximally through variable lengths of the colon. Bloody diarrhoea, abdominal pain and tenesmus are typical symptoms. Crohn's disease more often causes discontinuous, skip lesions and may involve any part of the gastrointestinal tract.",
+      "id": "sba-Abdomen-18"
     }
   ]
 }

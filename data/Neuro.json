@@ -52,6 +52,45 @@
       "correctAnswer": 2,
       "explanation": "Phenytoin is classically associated with fetal hydantoin syndrome, which can include craniofacial abnormalities such as cleft lip and cleft palate, growth restriction, hypoplastic nails and distal phalanges, and developmental impairment. Valproic acid is particularly associated with neural tube defects, especially spina bifida.",
       "id": "sba-Neuro-4"
+    },
+    {
+      "stem": "A young man involved in a head-on motor vehicle collision is brought to the hospital unconscious with unstable vital signs. Which of the following is a sign of an anterior cranial fossa basilar skull fracture?",
+      "options": [
+        "Battle's sign",
+        "CSF otorrhea",
+        "Nape of neck spasm",
+        "Panda eyes (raccoon eyes)",
+        "CSF rhinorrhea"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Panda eyes, or periorbital ecchymosis, are classically associated with an anterior cranial fossa fracture. CSF rhinorrhea can also occur with an anterior skull-base fracture, but panda eyes is the intended answer among these options. Battle's sign is bruising over the mastoid region, while CSF otorrhea suggests a skull-base fracture involving structures near the ear.",
+      "id": "sba-Neuro-5"
+    },
+    {
+      "stem": "Which of the following clinical findings indicates a neurosurgical emergency requiring immediate intervention?",
+      "options": [
+        "Chronic headache without neurological deficits",
+        "Loss of consciousness with signs of cerebellar tonsillar herniation",
+        "Stable mild concussion with a normal neurological examination",
+        "Chronic subdural collection without mass effect or neurological symptoms",
+        "Intermittent tension-type headache relieved by analgesics"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Loss of consciousness associated with cerebellar tonsillar herniation is a neurosurgical emergency because compression of the medulla can rapidly impair respiratory and cardiovascular function. Immediate resuscitation, urgent neuroimaging when feasible, and neurosurgical intervention are required.",
+      "id": "sba-Neuro-6"
+    },
+    {
+      "stem": "What is the approximate upper limit of normal intracranial pressure (ICP) in a resting, supine adult?",
+      "options": [
+        "5 mmHg",
+        "10 mmHg",
+        "15 mmHg",
+        "20 mmHg",
+        "25 mmHg"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Normal intracranial pressure in a resting adult is approximately 5–15 mmHg. Therefore, 15 mmHg is commonly considered the upper limit of the normal range. Sustained ICP above 20–22 mmHg is generally considered elevated and may require intervention depending on the clinical context.",
+      "id": "sba-Neuro-7"
     }
   ]
 }

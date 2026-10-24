@@ -91,6 +91,19 @@
       "correctAnswer": 3,
       "explanation": "Varicose veins with venous ulceration are the most likely diagnosis. Tortuous dilatation of the great saphenous vein indicates varicose veins, while leg heaviness worsened by prolonged standing and an ulcer at the medial malleolus are characteristic of chronic venous hypertension caused by venous valve incompetence.",
       "id": "sba-Vascular-7"
+    },
+    {
+      "stem": "Which of the following statements correctly differentiates an arterial ulcer from a venous ulcer?",
+      "options": [
+        "Arterial ulcers commonly occur on the toes, while venous ulcers commonly occur around the medial malleolus.",
+        "Arterial ulcers are usually shallow and irregular, while venous ulcers are typically deep and punched-out.",
+        "Arterial ulcers are associated with warm skin and palpable pulses, while venous ulcers are associated with cold skin and absent pulses.",
+        "Arterial ulcers are commonly associated with oedema and varicose veins, while venous ulcers are associated with intermittent claudication.",
+        "Arterial ulcers commonly occur over the medial malleolus, while venous ulcers commonly occur at the tips of the toes."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Arterial ulcers commonly affect distal sites such as the toes, heels, and pressure points because of inadequate arterial perfusion. Venous ulcers typically occur in the gaiter region, especially around the medial malleolus, due to chronic venous hypertension. Arterial ulcers are often painful, deep, and punched-out, with cool skin and reduced pulses; venous ulcers are often shallow and irregular, with oedema, pigmentation, and venous eczema.",
+      "id": "sba-Vascular-8"
     }
   ]
 }

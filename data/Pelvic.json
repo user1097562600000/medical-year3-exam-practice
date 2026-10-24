@@ -65,6 +65,32 @@
       "correctAnswer": 2,
       "explanation": "Portal hypertension is classically associated with anorectal varices rather than being an established direct cause of hemorrhoids. Chronic constipation, pregnancy, repeated straining, and low dietary fibre intake are recognized factors associated with symptomatic hemorrhoidal disease.",
       "id": "sba-Pelvic-5"
+    },
+    {
+      "stem": "A patient presents with a suddenly painful lump at the 7 o’clock position around the anal verge. The lump is tender and bluish-purple on inspection. What is the most likely diagnosis?",
+      "options": [
+        "Thrombosed external haemorrhoid",
+        "Thrombosed internal haemorrhoid",
+        "Acute anal fissure",
+        "Perianal abscess",
+        "Rectal prolapse"
+      ],
+      "correctAnswer": 0,
+      "explanation": "A thrombosed external haemorrhoid typically presents as a sudden, severely painful, tender, bluish-purple lump at the anal verge due to thrombosis in the external haemorrhoidal venous plexus. Internal haemorrhoids are usually painless unless prolapsed and strangulated. An anal fissure causes severe pain during defecation, while a perianal abscess typically causes progressive pain, swelling and sometimes fever.",
+      "id": "sba-Pelvic-6"
+    },
+    {
+      "stem": "Which of the following statements regarding the clinical features of inguinal hernia is FALSE?",
+      "options": [
+        "An inguinal hernia may present as a groin swelling that becomes more prominent on coughing.",
+        "The swelling may be reducible when the patient lies down.",
+        "A cough impulse may be present on examination.",
+        "A worm-like sensation in the groin is a characteristic symptom of an inguinal hernia.",
+        "An inguinal hernia may cause dragging discomfort in the groin."
+      ],
+      "correctAnswer": 3,
+      "explanation": "A worm-like sensation is not a characteristic feature of an inguinal hernia. Inguinal hernias more typically present with a groin bulge, cough impulse, reducibility and sometimes dragging discomfort. A worm-like or bag-of-worms sensation is classically associated with a varicocele, caused by dilated pampiniform plexus veins in the scrotum.",
+      "id": "sba-Pelvic-7"
     }
   ]
 }

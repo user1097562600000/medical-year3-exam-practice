@@ -1,4 +1,18 @@
 {
   "emqArray": [],
-  "sbaArray": []
+  "sbaArray": [
+    {
+      "stem": "A child presents with delayed eruption of the maxillary central incisors. A small, conical-shaped supernumerary tooth is found in the midline between the two maxillary central incisors. What is the most likely diagnosis?",
+      "options": [
+        "Odontoma",
+        "Mesiodens",
+        "Enamel pearl",
+        "Dilacerated central incisor",
+        "Natal tooth"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A mesiodens is a supernumerary tooth located in the midline between the maxillary central incisors. It often has a conical shape and may delay or prevent eruption of the permanent central incisors. Radiographic examination helps confirm its position and assess its effects on adjacent teeth.",
+      "id": "sba-Maxillofacial-1"
+    }
+  ]
 }

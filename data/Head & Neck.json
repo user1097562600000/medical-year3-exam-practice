@@ -156,6 +156,19 @@
       "correctAnswer": 1,
       "explanation": "The recurrent laryngeal nerve is the most likely nerve injured when hoarseness develops after thyroidectomy. It supplies all intrinsic muscles of the larynx except the cricothyroid muscle and provides sensory innervation below the vocal folds. Injury can cause vocal cord paralysis and hoarseness; bilateral injury may cause serious airway obstruction.",
       "id": "sba-Head & Neck-12"
+    },
+    {
+      "stem": "Which of the following thyroid malignancies is classified as a differentiated carcinoma and typically spreads through the bloodstream to distant sites such as bone and lungs?",
+      "options": [
+        "Papillary carcinoma",
+        "Medullary carcinoma",
+        "Anaplastic carcinoma",
+        "Thyroid lymphoma",
+        "Follicular carcinoma"
+      ],
+      "correctAnswer": 4,
+      "explanation": "Follicular thyroid carcinoma is a differentiated thyroid malignancy characterized by capsular and/or vascular invasion. It has a tendency to spread haematogenously to distant sites, particularly bone and lungs. Papillary carcinoma is also differentiated but more commonly spreads through lymphatics to cervical lymph nodes. Medullary carcinoma arises from parafollicular C cells, while anaplastic carcinoma is undifferentiated.",
+      "id": "sba-Head & Neck-13"
     }
   ]
 }

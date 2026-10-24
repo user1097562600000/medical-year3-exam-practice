@@ -1,4 +1,44 @@
 {
   "emqArray": [],
-  "sbaArray": []
+  "sbaArray": [
+    {
+      "stem": "What is the preferred surgical treatment for a symptomatic pterygium when excision is indicated?",
+      "options": [
+        "Simple excision alone",
+        "Excision with conjunctival allograft",
+        "Excision with conjunctival autograft",
+        "Excision with amniotic membrane transplantation",
+        "Corneal transplantation"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Excision with conjunctival autograft is generally the preferred surgical technique for pterygium because it significantly reduces recurrence compared with bare-sclera excision. The graft is usually taken from the patient's own superior bulbar conjunctiva. Amniotic membrane transplantation is an alternative in selected cases, such as when conjunctiva needs to be preserved for future glaucoma surgery or when the defect is extensive.",
+      "id": "sba-Eye-1"
+    },
+    {
+      "stem": "A child presents with an abnormal pupillary reflex (leukocoria) in one eye, with no history of previous ocular trauma. Which of the following conditions is a possible cause?",
+      "options": [
+        "Cataract",
+        "Persistent hyperplasia of the primary vitreous",
+        "Retinal detachment",
+        "Retinoblastoma",
+        "Retinopathy of prematurity"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Retinoblastoma is an important cause of leukocoria (a white pupillary reflex) in children without a history of ocular trauma. However, cataract, persistent hyperplasia of the primary vitreous, retinal detachment, and retinopathy of prematurity can also cause leukocoria. Without additional clinical details, the question is not uniquely determined; retinoblastoma is selected as the most important diagnosis to exclude.",
+      "id": "sba-Eye-2"
+    },
+    {
+      "stem": "What is the first-line management of an ocular lime burn?",
+      "options": [
+        "Instillation of topical corticosteroids",
+        "Immediate copious irrigation of the eye",
+        "Application of a topical antibiotic ointment",
+        "Removal of the corneal epithelium",
+        "Neutralization with a weak acid solution"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Immediate, copious irrigation is the first-line treatment for a lime burn of the eye. Lime is an alkaline substance that can penetrate ocular tissues and cause severe damage. Irrigation should begin immediately with clean water or saline and continue while checking ocular surface pH until it is near neutral and remains stable. Remove contact lenses and loose particulate matter; evert the eyelids and remove retained particles when feasible. Do not attempt chemical neutralization with an acid.",
+      "id": "sba-Eye-3"
+    }
+  ]
 }

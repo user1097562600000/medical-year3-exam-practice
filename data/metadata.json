@@ -48,15 +48,15 @@
   "Surgery": {
     "Principles": {
       "emq": 0,
-      "sba": 10
+      "sba": 11
     },
     "Head & Neck": {
       "emq": 0,
-      "sba": 12
+      "sba": 13
     },
     "Breast": {
       "emq": 0,
-      "sba": 6
+      "sba": 10
     },
     "Thorax": {
       "emq": 0,
@@ -64,11 +64,11 @@
     },
     "Abdomen": {
       "emq": 0,
-      "sba": 14
+      "sba": 18
     },
     "Pelvic": {
       "emq": 0,
-      "sba": 5
+      "sba": 7
     },
     "Perianal": {
       "emq": 0,
@@ -76,27 +76,27 @@
     },
     "Vascular": {
       "emq": 0,
-      "sba": 7
+      "sba": 8
     },
     "Ortho": {
       "emq": 0,
-      "sba": 0
+      "sba": 6
     },
     "ENT": {
       "emq": 0,
-      "sba": 0
+      "sba": 2
     },
     "Maxillofacial": {
       "emq": 0,
-      "sba": 0
+      "sba": 1
     },
     "Eye": {
       "emq": 0,
-      "sba": 0
+      "sba": 3
     },
     "Neuro": {
       "emq": 0,
-      "sba": 4
+      "sba": 7
     }
   }
 }

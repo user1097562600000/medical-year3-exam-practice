@@ -1,4 +1,83 @@
 {
   "emqArray": [],
-  "sbaArray": []
+  "sbaArray": [
+    {
+      "stem": "What is the normal carrying angle of the elbow in a healthy adult?",
+      "options": [
+        "0–5°",
+        "5–10°",
+        "10–15°",
+        "20–25°",
+        "30–35°"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The normal adult carrying angle is approximately 10–15° of valgus, although it varies with sex, age, and individual anatomy. It is measured with the elbow extended and the forearm supinated.",
+      "id": "sba-Ortho-1"
+    },
+    {
+      "stem": "Which of the following is NOT a characteristic deformity of congenital talipes equinovarus (CTEV)?",
+      "options": [
+        "Cavus of the medial longitudinal arch",
+        "Adduction of the forefoot",
+        "Varus deformity of the hindfoot",
+        "Equinus deformity of the ankle",
+        "Pronation of the midfoot"
+      ],
+      "correctAnswer": 4,
+      "explanation": "CTEV is classically characterized by CAVE: cavus, adductus, varus, and equinus. The foot is typically supinated rather than pronated. Therefore, midfoot pronation is the exception.",
+      "id": "sba-Ortho-2"
+    },
+    {
+      "stem": "What is the principal aim of open reduction and internal fixation (ORIF) in the treatment of a fracture?",
+      "options": [
+        "Anatomical reduction and stable fixation of the fracture",
+        "Rigid fixation of every fracture using only an intramedullary nail and screws",
+        "Immobilization without restoring fracture alignment",
+        "Removal of all bone fragments regardless of their viability",
+        "Early mobilization without achieving fracture stability"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The principal aim of ORIF is to restore fracture alignment as anatomically as appropriate and provide sufficient internal stability to facilitate healing and rehabilitation. The fixation method depends on the fracture pattern, bone involved, soft-tissue condition, and patient factors; options include plates and screws, intramedullary nails, and other devices.",
+      "id": "sba-Ortho-3"
+    },
+    {
+      "stem": "A 25-year-old man presents to the emergency department after a road traffic accident with an open tibial fracture. What is the most appropriate initial management?",
+      "options": [
+        "Immediate internal fixation with an intramedullary nail",
+        "Cover the wound with a sterile dressing, administer IV antibiotics promptly, and assess tetanus immunisation",
+        "Perform definitive wound closure before giving antibiotics",
+        "Apply a tight circumferential cast without wound assessment",
+        "Delay antibiotics until wound cultures are available"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Initial management of an open fracture follows trauma principles. Stabilise the patient using an ABCDE assessment, control life-threatening bleeding, cover the wound with a sterile dressing, give IV antibiotics as early as possible, assess tetanus status, and arrange urgent orthopaedic assessment. Definitive surgical management includes appropriate wound debridement and fracture stabilisation. Antibiotics should not be delayed for wound cultures.",
+      "id": "sba-Ortho-4"
+    },
+    {
+      "stem": "A patient presents with shoulder pain that is aggravated during a particular arc of shoulder abduction. Which structure is most commonly implicated?",
+      "options": [
+        "Glenoid labrum",
+        "Rotator cuff, particularly the supraspinatus tendon",
+        "Long head of the triceps tendon",
+        "Sternoclavicular joint",
+        "Biceps brachii short head tendon"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Pain during a particular arc of shoulder abduction, classically between approximately 60° and 120°, is known as a painful arc and suggests subacromial pain, commonly associated with rotator cuff tendinopathy or subacromial bursitis. The supraspinatus tendon is frequently involved. This finding is suggestive but is not diagnostic on its own.",
+      "id": "sba-Ortho-5"
+    },
+    {
+      "stem": "A 26-year-old man develops knee pain after twisting his knee during a football match. Examination reveals tenderness along the medial joint line. Which structure is most likely injured?",
+      "options": [
+        "Anterior cruciate ligament",
+        "Medial meniscus",
+        "Patellar tendon",
+        "Medial collateral ligament",
+        "Posterior cruciate ligament"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Joint-line tenderness following a twisting injury is suggestive of meniscal injury, particularly when accompanied by joint-line pain, catching, locking or effusion. Medial meniscal tears are common. However, joint-line tenderness alone is not diagnostic, and associated ligament injuries should also be considered.",
+      "id": "sba-Ortho-6"
+    }
+  ]
 }

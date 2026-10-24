@@ -78,6 +78,58 @@
       "correctAnswer": 4,
       "explanation": "Paget's disease of the breast is the most likely diagnosis because it characteristically presents with persistent unilateral eczematous, erythematous, and scaly changes involving the nipple and areola. Bloody nipple discharge may also occur. An underlying breast malignancy, commonly ductal carcinoma in situ or invasive carcinoma, may be present even when no palpable mass or axillary lymphadenopathy is detected. Diagnosis requires appropriate clinical assessment and biopsy of the affected nipple or skin.",
       "id": "sba-Breast-6"
+    },
+    {
+      "stem": "Which of the following is NOT included in the triple assessment of a breast lump?",
+      "options": [
+        "Histopathological examination (H&E staining)",
+        "Sentinel lymph node biopsy",
+        "True-cut (core needle) biopsy",
+        "Mammography",
+        "Ultrasound examination"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Sentinel lymph node biopsy is not part of the conventional triple assessment of a breast lump. Triple assessment consists of clinical assessment, imaging (mammography and/or ultrasound), and tissue diagnosis, usually by core needle biopsy. Histopathological examination of the biopsy specimen, including H&E staining, contributes to the tissue diagnosis.",
+      "id": "sba-Breast-7"
+    },
+    {
+      "stem": "Which of the following is a premalignant lesion associated with an increased risk of developing breast carcinoma?",
+      "options": [
+        "Fibroadenoma",
+        "Atypical ductal hyperplasia",
+        "Simple breast cyst",
+        "Duct ectasia",
+        "Fat necrosis"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Atypical ductal hyperplasia (ADH) is a high-risk proliferative breast lesion associated with an increased future risk of breast carcinoma. It shares some histological features with low-grade ductal carcinoma in situ (DCIS), but involves a more limited extent of abnormal ductal proliferation. ADH is best described as a high-risk lesion rather than an inevitable precursor to cancer.",
+      "id": "sba-Breast-8"
+    },
+    {
+      "stem": "During breast examination of a woman with a positive family history of breast cancer, which of the following physical findings should raise concern for malignancy?",
+      "options": [
+        "Bilateral symmetrical breasts",
+        "Smooth, mobile breast lump",
+        "Change in breast contour",
+        "Bilateral diffuse breast tenderness",
+        "Cyclical breast pain before menstruation"
+      ],
+      "correctAnswer": 2,
+      "explanation": "A change in breast contour, particularly new distortion, skin tethering, or dimpling, can indicate an underlying breast malignancy. A positive family history increases concern and warrants appropriate risk assessment, but contour change alone is not diagnostic of cancer.",
+      "id": "sba-Breast-9"
+    },
+    {
+      "stem": "A woman presents with blood-stained nipple discharge. Which of the following should be assessed during further clinical examination?",
+      "options": [
+        "Whether the discharge arises from a single or multiple ducts",
+        "Whether the discharge is unilateral or bilateral",
+        "Whether an associated breast lump is present",
+        "Whether there are nipple changes, such as cracking, ulceration or retraction",
+        "All of the above"
+      ],
+      "correctAnswer": 4,
+      "explanation": "Assessment of blood-stained nipple discharge should establish whether it is unilateral or bilateral, arises from a single or multiple ducts, and is associated with a breast lump or nipple abnormalities such as ulceration or retraction. These findings help assess the likelihood of an underlying intraductal lesion or breast malignancy and guide further investigation.",
+      "id": "sba-Breast-10"
     }
   ]
 }

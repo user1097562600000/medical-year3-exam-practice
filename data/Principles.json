@@ -130,6 +130,19 @@
       "correctAnswer": 1,
       "explanation": "The conventional standard autoclave cycle is saturated steam at 121°C and approximately 15 psi gauge pressure for at least 15 minutes, with the exposure time measured after the load reaches the required temperature. Actual cycle requirements depend on the load, packaging, and sterilizer validation.",
       "id": "sba-Principles-10"
+    },
+    {
+      "stem": "Which of the following best defines a sinus in surgical terminology?",
+      "options": [
+        "An abnormal communication between two epithelial surfaces",
+        "An abnormal blind-ending tract connecting a cavity or deep tissue to an epithelial surface",
+        "A closed cavity containing pus",
+        "A congenital absence of a normal anatomical opening",
+        "A tract connecting two hollow organs"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A sinus is an abnormal tract that extends from a focus of infection or cavity to an epithelial surface and has only one external opening. A fistula is an abnormal communication between two epithelial surfaces or between two epithelialised structures.",
+      "id": "sba-Principles-11"
     }
   ]
 }
