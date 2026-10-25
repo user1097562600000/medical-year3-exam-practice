@@ -234,6 +234,32 @@
       "correctAnswer": 3,
       "explanation": "Ulcerative colitis is a chronic inflammatory bowel disease characterised by continuous mucosal inflammation that begins in the rectum and extends proximally through variable lengths of the colon. Bloody diarrhoea, abdominal pain and tenesmus are typical symptoms. Crohn's disease more often causes discontinuous, skip lesions and may involve any part of the gastrointestinal tract.",
       "id": "sba-Abdomen-18"
+    },
+    {
+      "stem": "Which of the following statements about the pathophysiology and clinical assessment of jaundice is FALSE?",
+      "options": [
+        "Prehepatic jaundice commonly results from increased red blood cell destruction.",
+        "Hepatocellular jaundice may result from impaired bilirubin uptake, conjugation or excretion by hepatocytes.",
+        "Posthepatic jaundice may result from obstruction of the extrahepatic biliary tree.",
+        "Courvoisier's law is used to classify patients with jaundice into prehepatic, hepatic and posthepatic types.",
+        "Obstructive jaundice commonly causes increased conjugated bilirubin in the blood."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Courvoisier's law is a clinical observation concerning the likelihood of a palpable, non-tender gallbladder in a jaundiced patient. It suggests that this finding is more consistent with malignant distal biliary obstruction than with obstruction due to gallstones. It does not classify jaundice into prehepatic, hepatic and posthepatic categories; that classification is based on the underlying mechanism or site of bilirubin disturbance.",
+      "id": "sba-Abdomen-19"
+    },
+    {
+      "stem": "A patient presents with recurrent, progressive jaundice. Liver function tests show elevated alkaline phosphatase and bilirubin, and imaging demonstrates compression of the common hepatic duct by a gallstone impacted in the cystic duct region. What is the most likely diagnosis?",
+      "options": [
+        "Choledocholithiasis",
+        "Carcinoma of the head of the pancreas",
+        "Mirizzi syndrome",
+        "Acute viral hepatitis",
+        "Primary biliary cholangitis"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Mirizzi syndrome occurs when a gallstone impacted in the gallbladder neck or cystic duct causes external compression of the common hepatic duct, producing obstructive jaundice. It may cause a cholestatic liver enzyme pattern, with elevated alkaline phosphatase and conjugated bilirubin. In advanced cases, inflammation can lead to a cholecystobiliary fistula.",
+      "id": "sba-Abdomen-20"
     }
   ]
 }

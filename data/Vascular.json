@@ -104,6 +104,19 @@
       "correctAnswer": 0,
       "explanation": "Arterial ulcers commonly affect distal sites such as the toes, heels, and pressure points because of inadequate arterial perfusion. Venous ulcers typically occur in the gaiter region, especially around the medial malleolus, due to chronic venous hypertension. Arterial ulcers are often painful, deep, and punched-out, with cool skin and reduced pulses; venous ulcers are often shallow and irregular, with oedema, pigmentation, and venous eczema.",
       "id": "sba-Vascular-8"
+    },
+    {
+      "stem": "A patient presents with buttock pain and features of lower-limb ischaemia. On examination, the dorsalis pedis pulse is absent. Which arterial lesion is the most likely underlying cause?",
+      "options": [
+        "Femoral artery stenosis",
+        "Popliteal artery aneurysm",
+        "Aortoiliac occlusive disease",
+        "Deep venous thrombosis",
+        "Chronic venous insufficiency"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Aortoiliac occlusive disease can cause buttock claudication because the internal iliac circulation supplies the gluteal muscles. If the common or external iliac arteries are also significantly obstructed, distal pulses such as the dorsalis pedis pulse may be reduced or absent. The exact lesion depends on the distribution of symptoms and vascular examination findings.",
+      "id": "sba-Vascular-9"
     }
   ]
 }

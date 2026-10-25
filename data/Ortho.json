@@ -78,6 +78,71 @@
       "correctAnswer": 1,
       "explanation": "Joint-line tenderness following a twisting injury is suggestive of meniscal injury, particularly when accompanied by joint-line pain, catching, locking or effusion. Medial meniscal tears are common. However, joint-line tenderness alone is not diagnostic, and associated ligament injuries should also be considered.",
       "id": "sba-Ortho-6"
+    },
+    {
+      "stem": "A 35-year-old man presents with sudden pain in the back of his ankle after pushing off forcefully while playing football. On examination, an Achilles tendon rupture is suspected. Which clinical test is most useful for assessing the integrity of the Achilles tendon?",
+      "options": [
+        "Anterior drawer test",
+        "Thompson's test",
+        "Tinel's sign",
+        "McMurray's test",
+        "Trendelenburg test"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Thompson's test, also called the calf-squeeze test, assesses Achilles tendon integrity. With the patient lying prone and the feet extending beyond the examination table, squeezing the calf normally produces plantarflexion of the foot. Absent or markedly reduced plantarflexion suggests Achilles tendon rupture.",
+      "id": "sba-Ortho-7"
+    },
+    {
+      "stem": "A 45-year-old man is scheduled for open reduction and internal fixation of a tibial fracture using plates and screws. Which of the following is the most appropriate timing for prophylactic intravenous antibiotic administration?",
+      "options": [
+        "Administer intravenous antibiotics within 60 minutes before the surgical incision.",
+        "Administer intravenous antibiotics 24 hours before the operation.",
+        "Administer intravenous antibiotics only after the operation is completed.",
+        "Administer intravenous antibiotics when the wound becomes visibly contaminated.",
+        "Administer intravenous antibiotics 6 hours after the operation."
+      ],
+      "correctAnswer": 0,
+      "explanation": "For most operations involving internal fixation of fractures, prophylactic intravenous antibiotics should be administered within 60 minutes before the surgical incision. This helps ensure adequate tissue antibiotic concentrations when the incision is made. Antibiotics requiring prolonged infusion, such as vancomycin, are generally started earlier so the infusion is completed before incision. Open fractures require prompt antibiotic administration as soon as possible, alongside appropriate trauma and wound management.",
+      "id": "sba-Ortho-8"
+    },
+    {
+      "stem": "A 12-year-old boy presents with a midshaft forearm fracture. He is otherwise clinically stable. Which is the most appropriate principle of fracture reduction in the emergency setting?",
+      "options": [
+        "Apply a tight bandage over the fracture to reduce swelling before manipulation.",
+        "Use repeated forceful manipulation to achieve perfect anatomical alignment.",
+        "Apply traction and allow the fracture to reduce suddenly without controlled manipulation.",
+        "Perform immediate open reduction and internal fixation in every case.",
+        "Use gentle, minimal manipulation to restore length, alignment and rotation, then immobilize the fracture."
+      ],
+      "correctAnswer": 4,
+      "explanation": "The general principle of closed fracture reduction is to use controlled, gentle manipulation to restore acceptable length, alignment and rotation, followed by appropriate immobilization. Repeated forceful manipulation can damage soft tissues, blood vessels and nerves. Reduction should be performed with suitable analgesia or sedation, with neurovascular assessment before and after the procedure. The need for surgery depends on fracture stability, displacement, acceptability of reduction and other clinical factors.",
+      "id": "sba-Ortho-9"
+    },
+    {
+      "stem": "A patient presents with lower back pain radiating down the posterior aspect of one leg. Which clinical examination test is commonly used to assess irritation of the lower lumbar and sacral nerve roots?",
+      "options": [
+        "Thomas test",
+        "Straight leg raising test",
+        "Trendelenburg test",
+        "McMurray's test",
+        "FABER test"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The straight leg raising (SLR) test assesses nerve root irritation, particularly involving L5 and S1, commonly due to a prolapsed lumbar intervertebral disc. With the patient supine, the examiner passively raises the straight leg. Reproduction of the patient's familiar radiating pain, typically between 30 and 70 degrees of hip flexion, supports lumbosacral nerve root irritation.",
+      "id": "sba-Ortho-10"
+    },
+    {
+      "stem": "An elderly patient presents after a fall and is diagnosed with a femoral neck fracture. Which of the following is the typical position of the affected lower limb?",
+      "options": [
+        "Lengthened and abducted",
+        "Shortened and internally rotated",
+        "Shortened and externally rotated",
+        "Normal length and alignment",
+        "Foot drop with the limb internally rotated"
+      ],
+      "correctAnswer": 2,
+      "explanation": "A displaced femoral neck fracture typically presents with a shortened and externally rotated affected limb. Displacement and muscle pull cause the characteristic posture. The degree of shortening and rotation varies with the fracture pattern and displacement; an impacted or undisplaced fracture may not produce these classic findings.",
+      "id": "sba-Ortho-11"
     }
   ]
 }

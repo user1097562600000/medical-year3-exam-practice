@@ -91,6 +91,45 @@
       "correctAnswer": 3,
       "explanation": "A worm-like sensation is not a characteristic feature of an inguinal hernia. Inguinal hernias more typically present with a groin bulge, cough impulse, reducibility and sometimes dragging discomfort. A worm-like or bag-of-worms sensation is classically associated with a varicocele, caused by dilated pampiniform plexus veins in the scrotum.",
       "id": "sba-Pelvic-7"
+    },
+    {
+      "stem": "Which of the following statements about haemorrhoids is FALSE?",
+      "options": [
+        "The main arterial supply to the haemorrhoidal cushions is derived from the superior rectal artery.",
+        "External haemorrhoids are lined by both transitional and stratified squamous epithelium.",
+        "Haemorrhoids involve enlargement and displacement of the normal anal cushions.",
+        "Internal haemorrhoids are lined by columnar and transitional epithelium.",
+        "Haemorrhoidal symptoms may occur in patients with portal hypertension."
+      ],
+      "correctAnswer": 1,
+      "explanation": "External haemorrhoids lie below the dentate line and are covered by anoderm lined with stratified squamous epithelium. They are not described as being lined by both transitional and squamous epithelium. Internal haemorrhoids lie above the dentate line and are covered by anorectal mucosa, including columnar and transitional epithelium depending on the location. Portal hypertension is associated with rectal varices and may coexist with haemorrhoids, but these are distinct conditions.",
+      "id": "sba-Pelvic-8"
+    },
+    {
+      "stem": "A man presents with left-sided scrotal pain accompanied by fever and dysuria. The testis can be palpated separately from the tender, enlarged epididymal region, and the pain is relieved by supporting the scrotum. What is the most likely diagnosis?",
+      "options": [
+        "Testicular torsion",
+        "Epididymo-orchitis",
+        "Torsion of the appendix testis",
+        "Incarcerated inguinal hernia",
+        "Hydrocele"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Epididymo-orchitis is suggested by scrotal pain associated with fever and dysuria, particularly when tenderness involves the epididymis. The testis may be distinguishable from the inflamed epididymis. Relief with scrotal support is traditionally described as Prehn's sign, but it is unreliable for distinguishing infection from testicular torsion. Sudden severe scrotal pain requires urgent assessment to exclude torsion.",
+      "id": "sba-Pelvic-9"
+    },
+    {
+      "stem": "A 16-year-old girl presents with bleeding during defecation but has no pain during bowel movements. Which of the following is the most likely cause?",
+      "options": [
+        "Anal fissure",
+        "Haemorrhoids (piles)",
+        "Rectal cancer",
+        "Rectal polyp",
+        "Perianal abscess"
+      ],
+      "correctAnswer": 3,
+      "explanation": "A rectal polyp is a likely cause of painless rectal bleeding in a child or adolescent. Juvenile polyps are a common type in this age group and may cause intermittent, bright-red bleeding during defecation. Haemorrhoids can also cause painless bleeding, but they are less typical in adolescents. Further clinical assessment is needed to establish the cause.",
+      "id": "sba-Pelvic-10"
     }
   ]
 }

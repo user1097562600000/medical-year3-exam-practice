@@ -143,6 +143,19 @@
       "correctAnswer": 1,
       "explanation": "A sinus is an abnormal tract that extends from a focus of infection or cavity to an epithelial surface and has only one external opening. A fistula is an abnormal communication between two epithelial surfaces or between two epithelialised structures.",
       "id": "sba-Principles-11"
+    },
+    {
+      "stem": "A medical student is observing an operation in the theatre when they accidentally touch a sterile instrument with an unsterile hand. What is the most appropriate action?",
+      "options": [
+        "Continue observing because the instrument has not yet been used.",
+        "Wipe the instrument with a sterile gauze and continue.",
+        "Inform the surgical team immediately so the contamination can be corrected.",
+        "Ignore the incident unless the surgeon notices it.",
+        "Rinse the instrument with normal saline and return it to the sterile field."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Any suspected breach of sterility must be reported immediately so that the contaminated instrument can be removed or replaced and the sterile field restored. Concealing the incident or attempting an unapproved correction may compromise patient safety and increase the risk of surgical-site infection.",
+      "id": "sba-Principles-12"
     }
   ]
 }

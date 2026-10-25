@@ -91,6 +91,19 @@
       "correctAnswer": 2,
       "explanation": "Normal intracranial pressure in a resting adult is approximately 5–15 mmHg. Therefore, 15 mmHg is commonly considered the upper limit of the normal range. Sustained ICP above 20–22 mmHg is generally considered elevated and may require intervention depending on the clinical context.",
       "id": "sba-Neuro-7"
+    },
+    {
+      "stem": "A 60-year-old man with a history of smoking and lung cancer presents with a 3-week history of headache, nausea and unsteady gait. Brain MRI reveals multiple, well-defined, round, contrast-enhancing lesions located at the grey-white matter junction. What is the most likely diagnosis?",
+      "options": [
+        "Glioblastoma multiforme",
+        "Medulloblastoma",
+        "Meningioma",
+        "Brain metastases",
+        "Primary CNS lymphoma"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Multiple, well-defined, contrast-enhancing lesions at the grey-white matter junction in a patient with known lung cancer strongly suggest brain metastases. Lung cancer commonly spreads to the brain, and metastatic lesions often occur at the grey-white matter junction because circulating tumour cells lodge in small vessels in this region.",
+      "id": "sba-Neuro-8"
     }
   ]
 }
