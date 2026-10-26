@@ -122,8 +122,26 @@ function generateSbaCards(sbaQuestion, no) {
 
     optionsContainer.appendChild(button);
   });
+  
+  const explanationContainer = document.createElement("div");
+  explanationContainer.className = "sba-explanation";
+  
+  const explanationShowButton = document.createElement("button");
+  explanationShowButton.type = "button";
+  explanationShowButton.className = "sba-explanation-button";
+  explanationShowButton.textContent = "Show Explanation";
+  explanationShowButton.dataset.isShown = "false";
+  
+  const explanationContent = document.createElement("p");
+  explanationContent.className = "sba-explanation-content";
+  explanationContent.textContent = sbaQuestion.explanation;
+  
+  explanationContainer.append(
+    explanationShowButton,
+    explanationContent
+  );  
 
-  card.append(heading, stem, optionsContainer);
+  card.append(heading, stem, optionsContainer, explanationContainer);
 
   return card;
 }
@@ -200,55 +218,79 @@ function setPracticeEmqEvents(emqPaper, emqArr) {
   });
 }
 
+
+
 function setPracticeSbaEvents(sbaPaper, sbaArr) {
   sbaPaper.addEventListener("click", (e) => {
+    // Handle explanation toggle
+    const explanationButton = e.target.closest(
+      ".sba-explanation-button"
+    );
+
+    if (explanationButton && sbaPaper.contains(explanationButton)) {
+      const explanation = explanationButton.closest(".sba-explanation");
+      if (!explanation) return;
+
+      const isShown = explanation.classList.toggle("is-shown");
+
+      explanationButton.textContent = isShown
+        ? "Hide Explanation"
+        : "Show Explanation";
+
+      explanationButton.dataset.isShown = String(isShown);
+      return;
+    }
+
+    // Handle answer selection
     const button = e.target.closest(".sba-option");
     if (!button || !sbaPaper.contains(button)) return;
-    
+
     const card = button.closest(".sba-card");
-    if (!card) return;
-    
-    // Identify the question and selected answer
+    if (!card || card.classList.contains("answered")) return;
+
     const questionId = card.dataset.questionId;
     const selectedAnswer = Number(button.dataset.optionId);
-    
-    // Find the question in the original data
+
     const question = sbaArr.find(
       (q) => q.id === questionId
     );
+
     if (!question) return;
-    
-    // Clear previous selection and feedback
+
     const buttons = card.querySelectorAll(".sba-option");
-    
+
     buttons.forEach((option) => {
       option.setAttribute("aria-pressed", "false");
       option.classList.remove("correct", "incorrect");
     });
-    
-    // Mark the selected option
+
     button.setAttribute("aria-pressed", "true");
+
     card.classList.remove("correct", "incorrect");
-    card.style.pointerEvents = 'none';
-    
-    setTimeout(() => {
-      card.style.pointerEvents = 'auto';
-    }, 2000)
-    
-    setTimeout(() => {
-      navigator.vibrate(50);
-    }, 600);
-    
-    // Check the answer
+
     if (selectedAnswer === question.correctAnswer) {
       button.classList.add("correct");
       card.classList.add("correct");
     } else {
       button.classList.add("incorrect");
       card.classList.add("incorrect");
+      
+      const correctButton = card.querySelector(
+        `.sba-option[data-option-id="${question.correctAnswer}"]`
+      );
+      
+      if (correctButton) {
+        correctButton.classList.add("correct");
+      }
     }
+
+    setTimeout(() => {
+      navigator.vibrate?.(50);
+      card.classList.add("answered");
+    }, 600);
   });
 }
+
 
 export function startQuiz(questionData, mode) {
   
