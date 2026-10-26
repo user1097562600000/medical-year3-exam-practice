@@ -229,7 +229,7 @@
   padding: 0 0.5em;
   overflow: hidden;
   margin-block: 0;
-  font-size: clamp(13px, 2.6vw, 15px);
+  font-size: clamp(13px, 4.4vw, 15px);
   transition:
     max-height 800ms ease,
     opacity 600ms ease,
