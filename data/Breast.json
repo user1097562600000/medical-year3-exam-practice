@@ -130,6 +130,19 @@
       "correctAnswer": 4,
       "explanation": "Assessment of blood-stained nipple discharge should establish whether it is unilateral or bilateral, arises from a single or multiple ducts, and is associated with a breast lump or nipple abnormalities such as ulceration or retraction. These findings help assess the likelihood of an underlying intraductal lesion or breast malignancy and guide further investigation.",
       "id": "sba-Breast-10"
+    },
+    {
+      "stem": "All of the following are histological types or patterns of breast carcinoma, EXCEPT:",
+      "options": [
+        "Invasive ductal carcinoma",
+        "Invasive lobular carcinoma",
+        "Medullary carcinoma",
+        "Paget disease of the breast",
+        "Phyllodes tumour"
+      ],
+      "correctAnswer": 4,
+      "explanation": "Phyllodes tumour is a fibroepithelial breast neoplasm composed of stromal and epithelial components, rather than a histological type of breast carcinoma. It may be benign, borderline, or malignant. The other options are recognized forms or patterns of breast carcinoma, although Paget disease is specifically an intraepidermal adenocarcinoma involving the nipple-areolar complex and is often associated with underlying ductal carcinoma.",
+      "id": "sba-Breast-11"
     }
   ]
 }

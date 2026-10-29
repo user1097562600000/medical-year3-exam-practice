@@ -26,6 +26,71 @@
       "correctAnswer": 3,
       "explanation": "The modified Sims' position is a commonly taught position for digital per-rectal examination. The patient lies on the left side with the hips and knees flexed, usually with the right hip and knee flexed more than the left. This position provides access to the anus and rectum while maintaining reasonable patient comfort and privacy. Terminology varies between clinical references, and the modified Sims' position overlaps with the left lateral position.",
       "id": "sba-Perianal-2"
+    },
+    {
+      "stem": "During a routine examination of a patient in the lithotomy position, a clinician notes a perianal external opening located on the skin. In this standard anatomical clock orientation, which of the following landmarks serves as the 12 o'clock position?",
+      "options": [
+        "The coccyx",
+        "The patient's right lateral side",
+        "The pubis",
+        "The patient's left lateral side",
+        "The ischial tuberosity"
+      ],
+      "correctAnswer": 2,
+      "explanation": "In the lithotomy position, the anterior aspect facing the pubis is designated as 12 o'clock, while the posterior aspect facing the coccyx is 6 o'clock.",
+      "id": "sba-Perianal-3"
+    },
+    {
+      "stem": "A surgical resident is reviewing the pathology of a complex fistula in ano. To correctly identify the primary internal opening versus the secondary external opening, which of the following features best describes the typical location and origin of the primary internal opening?",
+      "options": [
+        "It is situated on the perianal skin well outside the anal verge.",
+        "It is found within the deep ischiorectal fossa without communicating with the lumen.",
+        "It is located at the anal verge directly under the anoderm surface.",
+        "It is located at the dentate line within the anal canal, originating from infected crypt glands.",
+        "It is situated superior to the pelvic floor muscles within the rectal mucosa."
+      ],
+      "correctAnswer": 3,
+      "explanation": "The internal opening represents the origin of the fistula tract and is typically found at the dentate line within the anal canal, where infected anal crypt glands cross into the sphincter spaces.",
+      "id": "sba-Perianal-4"
+    },
+    {
+      "stem": "An external fistula opening is identified on the perianal skin posterior to the transverse anal line. According to Goodsall's rule, what anatomical path will this tract most likely follow to reach its internal opening?",
+      "options": [
+        "A straight radial path leading to the nearest lateral wall of the anal canal",
+        "A direct or curved path leading to the posterior midline at the 6 o'clock position",
+        "A curved path leading directly to the anterior midline at 12 o'clock",
+        "A spiral path making multiple rotations around the external sphincter muscle",
+        "An ascending path that exits superiorly into the supralevator space"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Goodsall's rule dictates that external openings located posterior to the transverse anal line will track back in a straight or curved path to the posterior midline at the 6 o'clock position.",
+      "id": "sba-Perianal-5"
+    },
+    {
+      "stem": "When evaluating an external opening located anterior to the transverse anal line, the clinician considers exceptions to the typical straight radial tracking. According to anatomical principles, an anterior external opening located within 30 degrees of either side of the anterior midline will most likely travel toward which internal location?",
+      "options": [
+        "It will curve backward to terminate at the 6 o'clock posterior midline position.",
+        "It will track directly into the peritoneal cavity rather than the anal canal.",
+        "It will follow a curved path to terminate at the 12 o'clock anterior midline position.",
+        "It will exit laterally into the soft tissue of the thigh.",
+        "It will travel in a straight radial line directly to the 3 o'clock position."
+      ],
+      "correctAnswer": 2,
+      "explanation": "While most anterior openings run in a straight radial path to the nearest anal wall, those located close to the anterior midline (within 30 degrees) tend to curve and open internally at the 12 o'clock position.",
+      "id": "sba-Perianal-6"
+    },
+    {
+      "stem": "A patient presents with a single perianal external opening located on the skin precisely at the 4 o'clock position. Based on Goodsall's rule, where is the primary internal opening within the anal canal most likely located?",
+      "options": [
+        "At the 4 o'clock position in a straight radial path",
+        "At the 12 o'clock position via a curved anterior path",
+        "At the 3 o'clock position via a lateral tracking path",
+        "At the 6 o'clock position via a posterior tracking path",
+        "At the 9 o'clock position via a horseshoe-shaped deep path"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Because the 4 o'clock position lies posterior to the transverse anal line, Goodsall's rule states that the tract will curve backward to open at the posterior midline, which is the 6 o'clock position.",
+      "id": "sba-Perianal-7"
     }
   ]
 }

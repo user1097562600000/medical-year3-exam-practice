@@ -104,6 +104,84 @@
       "correctAnswer": 3,
       "explanation": "Multiple, well-defined, contrast-enhancing lesions at the grey-white matter junction in a patient with known lung cancer strongly suggest brain metastases. Lung cancer commonly spreads to the brain, and metastatic lesions often occur at the grey-white matter junction because circulating tumour cells lodge in small vessels in this region.",
       "id": "sba-Neuro-8"
+    },
+    {
+      "stem": "Which of the following structures is most commonly associated with an epidural haematoma following head trauma?",
+      "options": [
+        "Anterior cerebral artery",
+        "Internal carotid artery",
+        "Middle meningeal artery",
+        "Superior sagittal sinus",
+        "Vertebral artery"
+      ],
+      "correctAnswer": 2,
+      "explanation": "An epidural haematoma classically results from injury to the middle meningeal artery, often associated with a temporal bone fracture near the pterion. Arterial bleeding causes blood to accumulate between the inner surface of the skull and the periosteal layer of the dura mater. The haematoma may expand rapidly and cause raised intracranial pressure.",
+      "id": "sba-Neuro-9"
+    },
+    {
+      "stem": "Which of the following combinations represents Cushing's triad, a classic sign of severely raised intracranial pressure?",
+      "options": [
+        "Fever, photophobia, and neck stiffness",
+        "Hypertension, bradycardia, and hyperthermia",
+        "Hypertension, bradycardia, and irregular respiration",
+        "Hypotension, bradycardia, and pinpoint pupils",
+        "Hypotension, tachycardia, and apnoea"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Cushing's triad consists of hypertension, bradycardia, and irregular respiration. It is a late and ominous physiological response to severely raised intracranial pressure, suggesting brainstem compression and possible impending herniation.",
+      "id": "sba-Neuro-10"
+    },
+    {
+      "stem": "What is the most important initial imaging investigation in a patient with suspected acute stroke?",
+      "options": [
+        "MRI brain with contrast",
+        "CT angiography",
+        "Non-contrast CT brain",
+        "Carotid Doppler ultrasonography",
+        "Electroencephalography (EEG)"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Urgent non-contrast CT of the brain is the standard initial investigation in many acute stroke pathways because it rapidly identifies intracranial haemorrhage and helps distinguish haemorrhagic from ischaemic stroke. Early ischaemic changes may be subtle or absent on CT, so a normal scan does not exclude an acute ischaemic stroke.",
+      "id": "sba-Neuro-11"
+    },
+    {
+      "stem": "What is the primary pathophysiological mechanism responsible for hydrocephalus?",
+      "options": [
+        "Excessive neuronal apoptosis",
+        "Increased cerebral perfusion",
+        "An imbalance between cerebrospinal fluid production, circulation, and absorption",
+        "Reduced cerebral oxygen consumption",
+        "Decreased intracranial blood volume"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Hydrocephalus results from abnormal accumulation of cerebrospinal fluid (CSF) within the brain's ventricular system, causing ventricular enlargement. This usually occurs because CSF flow is obstructed, absorption is impaired, or, rarely, CSF production is excessive. The resulting ventricular expansion can increase intracranial pressure and damage surrounding brain tissue.",
+      "id": "sba-Neuro-12"
+    },
+    {
+      "stem": "Which maternal nutritional deficiency is most strongly associated with an increased risk of neural tube defects in the developing fetus?",
+      "options": [
+        "Vitamin B12 deficiency",
+        "Folic acid deficiency",
+        "Iron deficiency",
+        "Vitamin D deficiency",
+        "Calcium deficiency"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Folic acid (vitamin B9) deficiency is strongly associated with neural tube defects, including spina bifida and anencephaly. Folate is essential for DNA synthesis, cell division, and normal neural tube development during early embryogenesis. Periconceptional folic acid supplementation reduces the risk of these defects.",
+      "id": "sba-Neuro-13"
+    },
+    {
+      "stem": "A 6-year-old boy presents with headache, vomiting, and unsteadiness. MRI reveals a midline mass in the posterior fossa. What is the most likely diagnosis?",
+      "options": [
+        "Ependymoma",
+        "Medulloblastoma",
+        "Craniopharyngioma",
+        "Pilocytic astrocytoma",
+        "Pinealoma"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Medulloblastoma is a malignant embryonal tumour that commonly occurs in the cerebellum of children, often in the midline vermis. It can cause truncal ataxia and obstruct the fourth ventricle, producing obstructive hydrocephalus with headache and vomiting. Although other posterior fossa tumours occur in children, the combination of young age and a midline posterior fossa mass strongly suggests medulloblastoma.",
+      "id": "sba-Neuro-14"
     }
   ]
 }

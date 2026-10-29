@@ -260,6 +260,45 @@
       "correctAnswer": 2,
       "explanation": "Mirizzi syndrome occurs when a gallstone impacted in the gallbladder neck or cystic duct causes external compression of the common hepatic duct, producing obstructive jaundice. It may cause a cholestatic liver enzyme pattern, with elevated alkaline phosphatase and conjugated bilirubin. In advanced cases, inflammation can lead to a cholecystobiliary fistula.",
       "id": "sba-Abdomen-20"
+    },
+    {
+      "stem": "A 60-year-old man presents with abdominal distension. Which of the following is the most appropriate initial step in abdominal examination?",
+      "options": [
+        "Auscultation of bowel sounds",
+        "Inspection for scars, distension, and visible peristalsis",
+        "Palpation for organomegaly",
+        "Percussion for shifting dullness",
+        "Testing for rebound tenderness"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Inspection is the first step in the standard abdominal examination. The examiner observes the abdominal contour, degree of distension, scars, visible peristalsis, dilated veins, and other abnormalities before proceeding to auscultation, percussion, and palpation.",
+      "id": "sba-Abdomen-21"
+    },
+    {
+      "stem": "A 45-year-old obese woman presents to the emergency department with severe epigastric pain radiating to the back, accompanied by nausea and vomiting. What is the most likely diagnosis?",
+      "options": [
+        "Acute pancreatitis",
+        "Acute cholecystitis",
+        "Gastritis",
+        "Biliary colic",
+        "Peptic ulcer disease"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Acute pancreatitis is the most likely diagnosis because severe epigastric pain radiating to the back, with nausea and vomiting, is a characteristic presentation. Obesity and female sex are also associated with gallstone disease, a common cause of acute pancreatitis. Diagnosis is supported by serum lipase at least three times the upper limit of normal and/or characteristic imaging findings, in the appropriate clinical context.",
+      "id": "sba-Abdomen-22"
+    },
+    {
+      "stem": "A medical student examines a patient with an abdominal mass. Which of the following features most strongly suggests that the mass arises from the kidney?",
+      "options": [
+        "The mass is ballotable",
+        "The mass is fixed and immobile",
+        "The patient has jaundice",
+        "The mass moves freely with respiration only",
+        "The mass is associated with shifting dullness"
+      ],
+      "correctAnswer": 0,
+      "explanation": "A renal mass is classically ballotable because the kidney lies in the posterior abdomen, behind the peritoneum. The examiner can place one hand posteriorly in the loin and the other anteriorly, then gently push the mass between the hands. Renal masses may also move with respiration, but ballotability is a particularly characteristic examination feature.",
+      "id": "sba-Abdomen-23"
     }
   ]
 }

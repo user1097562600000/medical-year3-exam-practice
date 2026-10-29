@@ -26,6 +26,19 @@
       "correctAnswer": 1,
       "explanation": "Lobar pneumonia causing lung consolidation is the most likely diagnosis. Inflammation fills the alveoli with exudate, making the affected lung tissue denser and improving transmission of vocal sounds. This produces dullness to percussion, increased vocal resonance, and bronchial breath sounds over the consolidated area. Fever, productive cough, and pleuritic chest pain support an acute infectious process.",
       "id": "sba-Thorax-2"
+    },
+    {
+      "stem": "A 65-year-old chronic smoker presents with progressive dyspnoea, weight loss, and haemoptysis. Imaging reveals a central hilar lung mass. What is the most likely diagnosis?",
+      "options": [
+        "Adenocarcinoma of the lung",
+        "Pulmonary embolism",
+        "Sarcoidosis",
+        "Squamous cell carcinoma of the lung",
+        "Pulmonary tuberculosis"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Squamous cell carcinoma is strongly associated with cigarette smoking and commonly arises centrally in the lung, often near the main or lobar bronchi. It may present with haemoptysis, cough, dyspnoea, and weight loss. A central hilar mass in an older chronic smoker therefore makes squamous cell carcinoma the most likely answer, although histopathology is required for confirmation.",
+      "id": "sba-Thorax-3"
     }
   ]
 }

@@ -130,6 +130,58 @@
       "correctAnswer": 3,
       "explanation": "A rectal polyp is a likely cause of painless rectal bleeding in a child or adolescent. Juvenile polyps are a common type in this age group and may cause intermittent, bright-red bleeding during defecation. Haemorrhoids can also cause painless bleeding, but they are less typical in adolescents. Further clinical assessment is needed to establish the cause.",
       "id": "sba-Pelvic-10"
+    },
+    {
+      "stem": "A 25-year-old woman presents with severe anal pain during defecation, accompanied by a few drops of bright-red blood streaking the stool. Which of the following is the most typical examination finding?",
+      "options": [
+        "A soft, compressible external anal swelling",
+        "A linear fissure in the posterior midline of the anal verge",
+        "A perianal sinus with purulent discharge",
+        "A prolapsing external anal mass",
+        "A painless, fluctuant perianal swelling"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The presentation is characteristic of an anal fissure, which typically appears as a linear tear in the anoderm, most commonly in the posterior midline. It causes severe pain during and after defecation, often with a small amount of bright-red blood on the stool or toilet paper.",
+      "id": "sba-Pelvic-11"
+    },
+    {
+      "stem": "A 30-year-old man presents with severe perianal pain, fever, and a painful swelling near the anus. The pain is severe enough to prevent him from sitting or walking comfortably. What is the most likely diagnosis?",
+      "options": [
+        "Anal abscess",
+        "Anal fissure",
+        "Thrombosed external haemorrhoid",
+        "Prolapsed internal haemorrhoid",
+        "Pilonidal sinus"
+      ],
+      "correctAnswer": 0,
+      "explanation": "An anal abscess is the most likely diagnosis because severe perianal pain, localized swelling, and fever suggest an acute infection with pus collection in the perianal tissues. An abscess may cause marked tenderness, warmth, erythema, and difficulty sitting or walking. Prompt surgical assessment is required because incision and drainage are usually necessary.",
+      "id": "sba-Pelvic-12"
+    },
+    {
+      "stem": "A 35-year-old man presents with a 4-month history of severe anal pain during defecation and occasional bright-red rectal bleeding. Examination reveals a chronic posterior midline anal fissure with indurated edges and a sentinel skin tag. Which type of ulcer best describes this lesion?",
+      "options": [
+        "A punched-out ulcer",
+        "A chronic fissure-shaped ulcer with fibrotic, indurated edges",
+        "A slough-covered undermined ulcer",
+        "A shallow, superficial ulcer with irregular edges",
+        "A malignant ulcer with everted edges"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A chronic anal fissure is a linear tear in the anoderm that may develop fibrotic, indurated edges, exposed internal sphincter fibres, a sentinel skin tag, and a hypertrophied anal papilla. It is best described as a chronic fissure-shaped ulcer rather than a typical punched-out, undermined, or everted malignant ulcer.",
+      "id": "sba-Pelvic-13"
+    },
+    {
+      "stem": "A 42-year-old woman with longstanding penetrating Crohn's disease presents with recurrent perianal sepsis and persistent fecal discharge through an external opening near the anus. Despite previous treatment, the fistula has recurred. Pelvic MRI demonstrates a complex tract extending from the rectum into the deep perineal tissues, with involvement of the levator ani. Which Parks classification best describes this fistula?",
+      "options": [
+        "Type I (Intersphincteric)",
+        "Type II (Transsphincteric)",
+        "Type III (Suprasphincteric)",
+        "Type IV (Extrasphincteric)",
+        "Type V (Anorectal)"
+      ],
+      "correctAnswer": 3,
+      "explanation": "An extrasphincteric fistula follows a course outside the sphincter complex and may extend through the levator ani, connecting the rectum to the perianal skin. This pattern is consistent with the MRI findings. The other Parks types are defined by their relationship to the internal and external anal sphincters. Crohn's disease and recurrent sepsis indicate complex disease, but recurrence risk alone does not establish the anatomical classification.",
+      "id": "sba-Pelvic-14"
     }
   ]
 }

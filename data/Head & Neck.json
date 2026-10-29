@@ -169,6 +169,45 @@
       "correctAnswer": 4,
       "explanation": "Follicular thyroid carcinoma is a differentiated thyroid malignancy characterized by capsular and/or vascular invasion. It has a tendency to spread haematogenously to distant sites, particularly bone and lungs. Papillary carcinoma is also differentiated but more commonly spreads through lymphatics to cervical lymph nodes. Medullary carcinoma arises from parafollicular C cells, while anaplastic carcinoma is undifferentiated.",
       "id": "sba-Head & Neck-13"
+    },
+    {
+      "stem": "Which of the following clinical findings in a patient with a parotid gland lump is the most reliable indicator of possible malignant transformation?",
+      "options": [
+        "Ipsilateral facial nerve paralysis associated with the lump",
+        "Firm consistency of the lump",
+        "Erythema of the overlying skin",
+        "A lump measuring more than 2 cm",
+        "Slow growth over several years"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Ipsilateral facial nerve weakness or paralysis associated with a parotid mass is a major warning sign of malignancy because malignant tumours may invade or compress the facial nerve. It is not absolutely diagnostic, but it is more concerning than size or firm consistency alone and warrants urgent specialist assessment.",
+      "id": "sba-Head & Neck-14"
+    },
+    {
+      "stem": "A 40-year-old man presents with a neck swelling that moves on swallowing. He also reports palpitations and tremors. Which of the following is the most likely associated finding in his history?",
+      "options": [
+        "Cold intolerance",
+        "Constipation",
+        "Heat intolerance",
+        "Myxoedema",
+        "Weight gain"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The neck swelling that moves with swallowing suggests a thyroid enlargement, while palpitations and tremors indicate thyrotoxicosis. Heat intolerance is a characteristic symptom of excess thyroid hormone due to increased metabolic activity and heat production.",
+      "id": "sba-Head & Neck-15"
+    },
+    {
+      "stem": "A patient with thyroid enlargement is found to have a bruit on auscultation over the thyroid gland. Which of the following is the most likely diagnosis?",
+      "options": [
+        "Diffuse toxic goitre",
+        "Hashimoto's thyroiditis",
+        "Multinodular goitre",
+        "De Quervain's thyroiditis",
+        "Thyroid cyst"
+      ],
+      "correctAnswer": 0,
+      "explanation": "A bruit over an enlarged thyroid suggests increased vascularity and blood flow, classically associated with Graves disease, which causes a diffuse toxic goitre. The bruit results from increased thyroid vascularity and turbulent blood flow. Although a bruit is a useful clinical clue, it is not completely specific to Graves disease.",
+      "id": "sba-Head & Neck-16"
     }
   ]
 }

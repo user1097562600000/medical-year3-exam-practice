@@ -156,6 +156,97 @@
       "correctAnswer": 2,
       "explanation": "Any suspected breach of sterility must be reported immediately so that the contaminated instrument can be removed or replaced and the sterile field restored. Concealing the incident or attempting an unapproved correction may compromise patient safety and increase the risk of surgical-site infection.",
       "id": "sba-Principles-12"
+    },
+    {
+      "stem": "A scrub nurse is preparing for elective abdominal surgery. After completing the surgical hand scrub, which procedure must be performed before donning the sterile surgical gown and gloves?",
+      "options": [
+        "Apply alcohol-based hand gel to the hands.",
+        "Apply a tourniquet to the patient's limb.",
+        "Don an unsterile face mask.",
+        "Dry the hands with ordinary paper towels.",
+        "Use a sterile towel to dry the hands and forearms."
+      ],
+      "correctAnswer": 4,
+      "explanation": "After surgical hand antisepsis, the hands and forearms must be dried using a sterile towel before donning the sterile gown and gloves. Dry from the fingers toward the elbow, using a separate portion of the towel for each hand and arm, and avoid bringing the towel back toward the hands or allowing the hands to contact nonsterile surfaces. The exact gowning sequence follows local theatre protocol.",
+      "id": "sba-Principles-13"
+    },
+    {
+      "stem": "A 64-year-old man is scheduled for elective hernia repair. Immediately before surgery, he appears drowsy following premedication. The junior doctor realizes that the patient has not yet signed the consent form. What is the most appropriate next step?",
+      "options": [
+        "Ask a relative to sign the consent form on the patient's behalf.",
+        "Assume implied consent and proceed with the operation.",
+        "Delay the elective surgery until valid informed consent can be obtained.",
+        "Document the situation in the notes and continue with the procedure.",
+        "Proceed because verbal consent was reportedly obtained earlier."
+      ],
+      "correctAnswer": 2,
+      "explanation": "For elective surgery, valid informed consent must be obtained while the patient has decision-making capacity and before sedating premedication impairs their ability to understand and decide. If the patient is now too drowsy to provide valid consent and no valid consent was obtained beforehand, the operation should be postponed until consent can be properly established. A relative cannot ordinarily consent on behalf of an adult who has capacity, and documentation alone does not replace consent.",
+      "id": "sba-Principles-14"
+    },
+    {
+      "stem": "During laparoscopic surgery, a bile duct injury occurs. A junior doctor is asked to speak with the patient about the complication. Which is the most appropriate action?",
+      "options": [
+        "Explain the complication honestly, describe the immediate management and planned next steps, and arrange appropriate senior involvement.",
+        "Discuss the injury only if the patient later develops symptoms.",
+        "Reassure the patient that everything is fine and avoid discussing the details.",
+        "Refuse to speak with the patient and leave all communication until the consultant is available.",
+        "Tell the patient that the injury is insignificant before confirming its severity."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Patients should be informed honestly and promptly about significant complications of their care, in a clear and compassionate manner. The doctor should explain what is known, the immediate management and planned next steps, acknowledge uncertainty where appropriate, and involve the responsible consultant or senior team. The discussion should be documented according to local policy. Information must not be concealed or minimized.",
+      "id": "sba-Principles-15"
+    },
+    {
+      "stem": "A 67-year-old man is reviewed on postoperative day 4 following a right hemicolectomy. He reports increasing pain around the surgical wound. Examination reveals erythema, warmth and purulent discharge. What is the most likely diagnosis?",
+      "options": [
+        "Cellulitis unrelated to the surgical wound",
+        "Normal postoperative inflammation",
+        "Seroma formation",
+        "Surgical site infection",
+        "Wound dehiscence without infection"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Increasing wound pain, erythema, warmth and purulent discharge on postoperative day 4 strongly suggest a surgical site infection (SSI). Purulent drainage is particularly concerning for wound infection. Assessment should include the extent of infection, systemic signs and whether deeper tissues or the organ space are involved.",
+      "id": "sba-Principles-16"
+    },
+    {
+      "stem": "Which of the following features best distinguishes a fistula from a sinus?",
+      "options": [
+        "Presence of an external opening",
+        "Presence of granulation tissue",
+        "Communication with the skin surface",
+        "Presence of multiple external openings",
+        "Communication between two epithelial surfaces or structures"
+      ],
+      "correctAnswer": 4,
+      "explanation": "A fistula is an abnormal communication between two epithelial surfaces or structures, such as an anal fistula connecting the anal canal to the skin. A sinus is a blind-ending tract that opens onto an epithelial surface, usually the skin. Both may have external openings and granulation tissue, so these features do not reliably distinguish them.",
+      "id": "sba-Principles-17"
+    },
+    {
+      "stem": "Which of the following methods is the most reliable routine method for sterilizing reusable heat-resistant surgical instruments?",
+      "options": [
+        "Steam sterilization under pressure (autoclaving)",
+        "Boiling in water for 15 minutes",
+        "Immersion in chlorhexidine solution",
+        "Formaldehyde application without a validated sterilization cycle",
+        "Ultraviolet irradiation"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Autoclaving uses saturated steam under pressure at a validated temperature and exposure time to destroy microorganisms, including bacterial spores. It is a standard, highly reliable method for sterilizing reusable heat-resistant surgical instruments when the cycle is appropriate for the load and is correctly monitored.",
+      "id": "sba-Principles-18"
+    },
+    {
+      "stem": "A surgeon applies an antiseptic solution to a patient's skin before making a surgical incision. This procedure is an example of which of the following?",
+      "options": [
+        "Aseptic technique",
+        "Chemical sterilization",
+        "Disinfection",
+        "Fumigation",
+        "Sterilization"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Applying an antiseptic solution to intact skin reduces the number of microorganisms and is classified as antisepsis. Among the options provided, disinfection is the closest intended answer, although antisepsis is the more precise term. Disinfection reduces or eliminates many pathogenic microorganisms on inanimate objects but does not reliably destroy bacterial spores. Sterilization destroys all forms of microbial life, including spores.",
+      "id": "sba-Principles-19"
     }
   ]
 }

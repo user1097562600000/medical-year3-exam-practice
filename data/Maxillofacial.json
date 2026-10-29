@@ -13,6 +13,19 @@
       "correctAnswer": 1,
       "explanation": "A mesiodens is a supernumerary tooth located in the midline between the maxillary central incisors. It often has a conical shape and may delay or prevent eruption of the permanent central incisors. Radiographic examination helps confirm its position and assess its effects on adjacent teeth.",
       "id": "sba-Maxillofacial-1"
+    },
+    {
+      "stem": "A patient presents to the emergency department with a mandibular fracture. He has a history of chronic alcohol misuse, poor dentition and frequent falls. Which is the most likely explanation for the fracture based on the information provided?",
+      "options": [
+        "Mandibular invasion by a parotid malignancy",
+        "Osteoporosis secondary to vitamin D deficiency",
+        "Dental caries complicated by mandibular osteomyelitis",
+        "Pathological fracture due to metastatic prostate cancer",
+        "Traumatic fracture resulting from repeated falls"
+      ],
+      "correctAnswer": 4,
+      "explanation": "Frequent falls provide a plausible traumatic mechanism for a mandibular fracture, particularly in a patient with chronic alcohol misuse, which can increase fall risk. However, the history alone cannot establish the mechanism definitively. Poor dentition may coexist with dental infection, and a pathological fracture should be considered if the fracture occurred after minimal trauma or imaging shows an underlying bone lesion.",
+      "id": "sba-Maxillofacial-2"
     }
   ]
 }

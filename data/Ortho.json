@@ -143,6 +143,58 @@
       "correctAnswer": 2,
       "explanation": "A displaced femoral neck fracture typically presents with a shortened and externally rotated affected limb. Displacement and muscle pull cause the characteristic posture. The degree of shortening and rotation varies with the fracture pattern and displacement; an impacted or undisplaced fracture may not produce these classic findings.",
       "id": "sba-Ortho-11"
+    },
+    {
+      "stem": "The following factors are associated with a better prognosis after peripheral nerve injury, EXCEPT:",
+      "options": [
+        "Early surgical exploration when indicated",
+        "Low-velocity injuries",
+        "Proximal nerve injuries",
+        "Sharp knife injuries",
+        "Young age"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Proximal nerve injuries generally have a poorer prognosis than distal injuries because the regenerating axons must travel a greater distance to reach their target muscles and sensory receptors. Proximal injuries may also be associated with more extensive damage and prolonged denervation. Young age, sharp clean transections that are appropriately repaired, and low-energy injuries are generally associated with better outcomes. Early exploration can be beneficial when indicated, particularly for suspected nerve transection or injuries requiring repair.",
+      "id": "sba-Ortho-12"
+    },
+    {
+      "stem": "Which of the following muscles has a single nerve supply, rather than dual innervation?",
+      "options": [
+        "Brachialis",
+        "Brachioradialis",
+        "Flexor digitorum profundus",
+        "Lumbricals",
+        "Pectoralis major"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Brachioradialis is supplied by the radial nerve, making it the clearest single-nerve answer. Brachialis is supplied mainly by the musculocutaneous nerve but often receives a contribution from the radial nerve. Flexor digitorum profundus has dual innervation: the lateral half is supplied by the anterior interosseous branch of the median nerve, and the medial half by the ulnar nerve. The lumbricals have dual nerve supply across the group: the lateral two are supplied by the median nerve and the medial two by the ulnar nerve. Pectoralis major receives both lateral and medial pectoral nerves.",
+      "id": "sba-Ortho-13"
+    },
+    {
+      "stem": "In an anterior dislocation of the shoulder joint, which nerve is most likely to be injured?",
+      "options": [
+        "Axillary nerve",
+        "Musculocutaneous nerve",
+        "Radial nerve",
+        "Suprascapular nerve",
+        "Upper or lower subscapular nerve"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The axillary nerve is most commonly injured in anterior shoulder dislocation because it passes close to the inferior aspect of the shoulder joint, winds around the surgical neck of the humerus, and may be stretched or compressed during dislocation. Injury can cause weakness of shoulder abduction due to deltoid dysfunction and sensory loss over the lateral shoulder, often called the regimental badge area.",
+      "id": "sba-Ortho-14"
+    },
+    {
+      "stem": "What is the first priority in the initial management of a patient with multiple injuries?",
+      "options": [
+        "Establish and maintain a patent airway while protecting the cervical spine",
+        "Control all external bleeding",
+        "Establish intravenous access and restore circulation",
+        "Assess neurological status using the Glasgow Coma Scale",
+        "Immobilize fractures with splints or plaster"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Airway assessment and management, with cervical spine protection, is the first step in the primary survey of a trauma patient. However, life-threatening external haemorrhage should be controlled immediately when identified, and catastrophic bleeding may be addressed before or alongside airway management according to the trauma protocol.",
+      "id": "sba-Ortho-15"
     }
   ]
 }
