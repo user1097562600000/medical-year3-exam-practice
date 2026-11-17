@@ -234,10 +234,11 @@
 .practice-contents {
   margin-top: 0.5em;
   width: 100%;
-  display: flex;
-  flex-wrap: wrap;
-  padding: 0.3em;
-  justify-content: center;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(123px, 1fr));
+  place-items: center;
+  place-content: start center;
+  padding: 0.4em 0.1em;
   height: 700px;
   overflow: scroll;
   border-radius: 1.2em;
@@ -247,9 +248,11 @@
 
 .practice-entries {
   aspect-ratio: 1/1;
+  box-sizing: content-box;
   display: flex;
   flex-direction: column;
-  width: 45%;
+  width: 80%;
+  max-width: 130px;
   padding: 0.3em;
   margin: 0.3em;
   border: 1px solid #109178;
@@ -260,10 +263,6 @@
   transform: translateY(10px);
   animation: entryAppear 350ms ease forwards;
   animation-delay: calc(var(--entry-index, 0) * 50ms);
-}
-
-.practice-entries:last-child {
-  margin-right: auto;
 }
 
 .entry-heading {
@@ -398,17 +397,6 @@
   }
   
   .practice-contents {
-    flex-grow: 1;
-    padding: 0.8em;
-    display: grid;
-    height: 550px;
-    grid-template-columns: 1fr 1fr 1fr 1fr;
-  }
-  
-  .practice-entries {
-    width: fit-content;
-    max-width: 160px;
-    min-width: 140px;
-    margin: 0.5em auto;
+    grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
   }
 }

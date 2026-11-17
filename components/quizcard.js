@@ -1,4 +1,6 @@
 import { playground } from "./parentele.js";
+import {showExamResults} from '/components/popup.js';
+import {homeState} from '/components/homepage.js';
 
 let emqNo;
 
@@ -64,7 +66,22 @@ function generateEmqCards(emqSet, no) {
       answers.appendChild(button);
     });
     
-    questionBlock.append(heading, stem, answers);
+    const explanationContainer = document.createElement("div");
+    explanationContainer.className = "emq-explanation";
+    
+    const explanationShowButton = document.createElement("button");
+    explanationShowButton.type = "button";
+    explanationShowButton.className = "emq-explanation-button";
+    explanationShowButton.textContent = "Show Explanation";
+    explanationShowButton.dataset.isShown = "false";
+    
+    const explanationContent = document.createElement("p");
+    explanationContent.className = "emq-explanation-content";
+    explanationContent.textContent = question.explanation;
+    
+    explanationContainer.append(explanationShowButton, explanationContent);
+    
+    questionBlock.append(heading, stem, answers, explanationContainer);
     questionsContainer.appendChild(questionBlock);
   });
   
@@ -166,6 +183,24 @@ function renderSBA(sbaArr) {
 
 function setPracticeEmqEvents(emqPaper, emqArr) {
   emqPaper.addEventListener("click", (e) => {
+    const explanationButton = e.target.closest(
+      ".emq-explanation-button"
+    );
+    
+    if (explanationButton && emqPaper.contains(explanationButton)) {
+      const explanation = explanationButton.closest(".emq-explanation");
+      if (!explanation) return;
+      
+      const isShown = explanation.classList.toggle("is-shown");
+      
+      explanationButton.textContent = isShown ?
+        "Hide Explanation" :
+        "Show Explanation";
+      
+      explanationButton.dataset.isShown = String(isShown);
+      return;
+    }
+        
     const button = e.target.closest(".emq-question-options .option");
     if (!button || !emqPaper.contains(button)) return;
     
@@ -198,14 +233,16 @@ function setPracticeEmqEvents(emqPaper, emqArr) {
     
     button.setAttribute("aria-pressed", "true");
     questionBlock.classList.remove("correct", "incorrect");
-    questionBlock.style.pointerEvents = "none";
     
-    setTimeout(() => {
-      questionBlock.style.pointerEvents = "auto";
-    }, 2000);
+    const correctButton = questionBlock.querySelector(`.option[data-option-id="${question.correctAnswer}"]`);
+    
+    if (correctButton) {
+      correctButton.classList.add("correct");
+    }
     
     setTimeout(() => {
       navigator.vibrate(50);
+      questionBlock.classList.add("answered");
     }, 600);
     
     if (selectedAnswer === question.correctAnswer) {
@@ -218,7 +255,60 @@ function setPracticeEmqEvents(emqPaper, emqArr) {
   });
 }
 
-
+function setExamEmqEvents(emqPaper, emqArr) {
+  emqPaper.addEventListener('click', (e) => {
+    const explanationButton = e.target.closest(
+      ".emq-explanation-button"
+    );
+    
+    if (explanationButton && emqPaper.contains(explanationButton)) {
+      const explanation = explanationButton.closest(".emq-explanation");
+      if (!explanation) return;
+      
+      const isShown = explanation.classList.toggle("is-shown");
+      
+      explanationButton.textContent = isShown ?
+        "Hide Explanation" :
+        "Show Explanation";
+      
+      explanationButton.dataset.isShown = String(isShown);
+      return;
+    }
+    
+    const button = e.target.closest(".emq-question-options .option");
+    if (!button || !emqPaper.contains(button)) return;
+    
+    const questionBlock = button.closest(".emq-question-content");
+    if (!questionBlock) return;
+    
+    const card = button.closest(".emq-card");
+    if (!card) return;
+    
+    const emqId = card.dataset.emqId;
+    const questionId = questionBlock.dataset.questionId;
+    const selectedAnswer = Number(button.dataset.optionId);
+    
+    const emqSet = emqArr.find((set) => set.id === emqId);
+    if (!emqSet) return;
+    
+    const question = emqSet.questions.find(
+      (q) => q.id === questionId
+    );
+    if (!question) return;
+    
+    const buttons = questionBlock.querySelectorAll(
+      ".emq-question-options .option"
+    );
+    
+    buttons.forEach((option) => {
+      option.setAttribute("aria-pressed", "false");
+    });
+    
+    button.setAttribute("aria-pressed", "true");
+    
+    question.selectedAnswer = selectedAnswer;
+  });
+}
 
 function setPracticeSbaEvents(sbaPaper, sbaArr) {
   sbaPaper.addEventListener("click", (e) => {
@@ -246,7 +336,7 @@ function setPracticeSbaEvents(sbaPaper, sbaArr) {
     if (!button || !sbaPaper.contains(button)) return;
 
     const card = button.closest(".sba-card");
-    if (!card || card.classList.contains("answered")) return;
+    if (!card) return;
 
     const questionId = card.dataset.questionId;
     const selectedAnswer = Number(button.dataset.optionId);
@@ -267,7 +357,7 @@ function setPracticeSbaEvents(sbaPaper, sbaArr) {
     button.setAttribute("aria-pressed", "true");
 
     card.classList.remove("correct", "incorrect");
-
+    
     if (selectedAnswer === question.correctAnswer) {
       button.classList.add("correct");
       card.classList.add("correct");
@@ -291,34 +381,173 @@ function setPracticeSbaEvents(sbaPaper, sbaArr) {
   });
 }
 
+function setExamSbaEvents(sbaPaper, sbaArr) {
+  sbaPaper.addEventListener('click', (e) => {
+    const explanationButton = e.target.closest(
+      ".sba-explanation-button"
+    );
+    
+    if (explanationButton && sbaPaper.contains(explanationButton)) {
+      const explanation = explanationButton.closest(".sba-explanation");
+      if (!explanation) return;
+      
+      const isShown = explanation.classList.toggle("is-shown");
+      
+      explanationButton.textContent = isShown ?
+        "Hide Explanation" :
+        "Show Explanation";
+      
+      explanationButton.dataset.isShown = String(isShown);
+      return;
+    }
+    
+    const button = e.target.closest('.sba-option');
+    if(!button || !sbaPaper.contains(button)) return;
+    
+    const card = button.closest('.sba-card');
+    if(!card) return;
+    
+    const questionId = card.dataset.questionId;
+    const selectedAnswer = Number(button.dataset.optionId);
+    
+    const question = sbaArr.find(
+      (q) => q.id === questionId
+    );
+    
+    if(!question) return;
+    
+    const buttons = card.querySelectorAll('.sba-option');
+    
+    buttons.forEach((option) => {
+      option.setAttribute("aria-pressed", "false");
+    });
+    
+    button.setAttribute("aria-pressed", "true");
+    
+    question.selectedAnswer = selectedAnswer;
+  });
+}
+
+function terminateExam(questionData, trigger = "Timeout") {
+  const ui = showExamResults(questionData);
+  ui.open();
+  homeState.examResultsUI = ui;
+  homeState.examActive = false;
+  homeState?.stopTimer();
+  
+  if (questionData.sbaArray?.length > 0) {
+    revalSbaAnswers(questionData.sbaArray);
+  }
+  
+  if (questionData.emqArray?.length > 0) {
+    revalEmqAnswers(questionData.emqArray);
+  }
+}
+
+function equipTerminationButton(el, questionData) {
+  const container = document.createElement('div');
+  container.className = 'exam-termination-container';
+  
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.id = 'exam-terminator';
+  button.textContent = 'Submit Exam';
+  
+  container.appendChild(button);
+  
+  button.addEventListener('click', () => {
+    if(!homeState.examActive) return;
+    terminateExam(questionData);
+  }, {once: true});
+  
+  el.appendChild(container);
+}
+
+function revalEmqAnswers(emqArr) {
+  const emqPaper = document.querySelector(".emq-container");
+  
+  const emqCards = emqPaper.querySelectorAll(".emq-card");
+  
+  emqCards.forEach((emqCard) => {
+    const emqSet = emqArr.find((q) => q.id === emqCard.dataset.emqId);
+    
+    const emqQuestionCards = emqCard.querySelectorAll(".emq-question-content");
+    
+    emqQuestionCards.forEach((questionCard) => {
+      const question = emqSet.questions.find((q) => q.id === questionCard.dataset.questionId);
+      if(question.selectedAnswer !== undefined){
+        const result = question.selectedAnswer === question.correctAnswer ? "correct" : "incorrect";
+        
+        questionCard.classList.add(result, "answered");
+        questionCard.querySelector(`.option[data-option-id="${question.correctAnswer}"]`).classList.add("correct");
+        questionCard.querySelector(`.option[data-option-id="${question.selectedAnswer}"]`).classList.add(result);
+      }else {
+        questionCard.classList.add("unanswered");
+        questionCard.querySelector(`.option[data-option-id="${question.correctAnswer}"]`).classList.add("invalid");
+      }
+    });
+  });
+}
+
+function revalSbaAnswers(sbaArr) {
+  const sbaPaper = document.querySelector('.sba-container');
+  
+  const sbaCards = sbaPaper.querySelectorAll('.sba-card');
+  
+  sbaCards.forEach((sbaCard) => {
+    const question = sbaArr.find((q) => q.id === sbaCard.dataset.questionId);
+    if(question.selectedAnswer !== undefined) {
+      const result = question.selectedAnswer === question.correctAnswer ? "correct" : "incorrect";
+      
+      sbaCard.classList.add(result, "answered");
+      sbaCard.querySelector(`.sba-option[data-option-id="${question.correctAnswer}"]`).classList.add("correct");
+      sbaCard.querySelector(`.sba-option[data-option-id="${question.selectedAnswer}"]`).classList.add(result);
+    }else {
+      sbaCard.classList.add("unanswered");
+      sbaCard.querySelector(`.sba-option[data-option-id="${question.correctAnswer}"]`).classList.add("invalid");
+    }
+  });
+}
 
 export function startQuiz(questionData, mode) {
   
   const container = document.createElement("div");
   container.className = "quiz-container";
   
-  if (questionData.emqArray !== null) {
+  if (questionData.emqArray?.length > 0) {
     emqNo = 1;
     
-    const emqArr = questionData.emqArray;
+    const emqPaper = renderEMQ(questionData.emqArray);
     
-    const emqPaper = renderEMQ(emqArr);
-    
-    if(mode == "practice") setPracticeEmqEvents(emqPaper, emqArr);
-    
+    if(mode == "practice") {
+      setPracticeEmqEvents(emqPaper, questionData.emqArray);
+    } else if (mode == "exam") {
+      setExamEmqEvents(emqPaper, questionData.emqArray);
+    }
     container.appendChild(emqPaper);
   }
   
-  if (questionData.sbaArray !== null) {
+  if (questionData.sbaArray?.length > 0) {
     
-    const sbaArr = questionData.sbaArray;
+    const sbaPaper = renderSBA(questionData.sbaArray);
     
-    const sbaPaper = renderSBA(sbaArr);
-    
-    if(mode == "practice") setPracticeSbaEvents(sbaPaper, sbaArr);
+    if(mode == "practice") {
+      setPracticeSbaEvents(sbaPaper, questionData.sbaArray);
+    } else if (mode == "exam") {
+      setExamSbaEvents(sbaPaper, questionData.sbaArray);
+    }
     
     container.appendChild(sbaPaper);
   }
   
   playground.replaceChildren(container);
+  
+  if(mode == "exam") {
+    equipTerminationButton(container, questionData);
+    
+    return () => {
+      terminateExam(questionData);
+    };
+  }
+
 }

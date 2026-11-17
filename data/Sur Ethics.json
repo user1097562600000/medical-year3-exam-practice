@@ -1,0 +1,44 @@
+{
+  "emqArray": [],
+  "sbaArray": [
+    {
+      "stem": "A 55-year-old man is scheduled for an elective laparoscopic cholecystectomy. During the preoperative consultation, he appears anxious and repeatedly asks whether the surgery is really necessary. Which of the following is the most appropriate initial response by the surgeon?",
+      "options": [
+      "I can refer you to another surgeon if you are not comfortable with my advice.",
+      "If you do not want the surgery, you can cancel it, but it is your responsibility.",
+      "You seem anxious about the surgery. Can you tell me what concerns you the most?",
+      "There is no need to worry; this is a routine procedure.",
+      "This surgery is the best option, and there are no real risks to worry about."
+      ],
+      "correctAnswer": 2,
+      "explanation": "The most appropriate initial response is to acknowledge the patient's anxiety and use an open-ended question to explore his concerns. This demonstrates empathy, encourages communication, and helps identify misunderstandings or fears. The surgeon can then explain the indications, benefits, risks, and alternatives to surgery, supporting informed decision-making without dismissing the patient's concerns or pressuring him.",
+      "id": "sba-Sur Ethics-1"
+    },
+    {
+      "stem": "A 64-year-old man is scheduled for elective hernia repair. Immediately before surgery, he appears drowsy following premedication. The junior doctor realizes that the patient has not yet signed the consent form. What is the most appropriate next step?",
+      "options": [
+      "Ask a relative to sign the consent form on the patient's behalf.",
+      "Assume implied consent and proceed with the operation.",
+      "Delay the elective surgery until valid informed consent can be obtained.",
+      "Document the situation in the notes and continue with the procedure.",
+      "Proceed because verbal consent was reportedly obtained earlier."
+      ],
+      "correctAnswer": 2,
+      "explanation": "For elective surgery, valid informed consent must be obtained while the patient has decision-making capacity and before sedating premedication impairs their ability to understand and decide. If the patient is now too drowsy to provide valid consent and no valid consent was obtained beforehand, the operation should be postponed until consent can be properly established. A relative cannot ordinarily consent on behalf of an adult who has capacity, and documentation alone does not replace consent.",
+      "id": "sba-Sur Ethics-2"
+    },
+    {
+      "stem": "During laparoscopic surgery, a bile duct injury occurs. A junior doctor is asked to speak with the patient about the complication. Which is the most appropriate action?",
+      "options": [
+      "Explain the complication honestly, describe the immediate management and planned next steps, and arrange appropriate senior involvement.",
+      "Discuss the injury only if the patient later develops symptoms.",
+      "Reassure the patient that everything is fine and avoid discussing the details.",
+      "Refuse to speak with the patient and leave all communication until the consultant is available.",
+      "Tell the patient that the injury is insignificant before confirming its severity."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Patients should be informed honestly and promptly about significant complications of their care, in a clear and compassionate manner. The doctor should explain what is known, the immediate management and planned next steps, acknowledge uncertainty where appropriate, and involve the responsible consultant or senior team. The discussion should be documented according to local policy. Information must not be concealed or minimized.",
+      "id": "sba-Sur Ethics-3"
+    }
+  ]
+}

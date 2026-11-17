@@ -28,7 +28,7 @@ async function getModule(module) {
       return null;
     }
     
-    const data = response.json();
+    const data = await response.json();
     return data;
     
   } catch (e){

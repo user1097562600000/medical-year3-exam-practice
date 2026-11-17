@@ -1,5 +1,52 @@
 {
-  "emqArray": [],
+  "emqArray": [
+    {
+      "id": "emq-Cardiovascular-1",
+      "options": [
+        "Kussmaul's sign",
+        "Absent a wave",
+        "Prominent y descent",
+        "Giant a wave",
+        "Large v wave",
+        "Absent y descent",
+        "Cannon a wave",
+        "Prominent x descent"
+      ],
+      "questions": [
+        {
+          "id": "emq-cardio-1-q1",
+          "stem": "A 65-year-old man with pulmonary hypertension and right ventricular hypertrophy undergoes cardiovascular examination. His JVP waveform shows markedly increased a waves due to forceful right atrial contraction against a hypertrophied, non-compliant right ventricle.",
+          "correctAnswer": 3,
+          "explanation": "Giant a waves occur when the right atrium contracts against increased resistance to right ventricular filling. They are classically associated with pulmonary hypertension, pulmonary stenosis and right ventricular hypertrophy."
+        },
+        {
+          "id": "emq-cardio-1-q2",
+          "stem": "A 55-year-old man with complete heart block has intermittent, unusually prominent waves in his JVP. These waves occur when the right atrium contracts while the tricuspid valve is closed because of simultaneous atrial and ventricular contraction.",
+          "correctAnswer": 6,
+          "explanation": "Cannon a waves result from atrial contraction against a closed tricuspid valve. They occur in complete heart block, AV dissociation and some tachyarrhythmias with AV dissociation."
+        },
+        {
+          "id": "emq-cardio-1-q3",
+          "stem": "A 72-year-old woman presents with progressive fatigue and an irregularly irregular pulse. On examination, the JVP waveform has no identifiable a waves.",
+          "correctAnswer": 1,
+          "explanation": "A waves are produced by right atrial contraction. In atrial fibrillation, there is no coordinated atrial contraction, so the a waves are absent."
+        },
+        {
+          "id": "emq-cardio-1-q4",
+          "stem": "A 60-year-old man presents with progressive dyspnoea, orthopnoea and peripheral oedema. On examination, he has a pansystolic murmur at the lower left sternal edge that increases with inspiration. His JVP demonstrates prominent systolic pulsations.",
+          "correctAnswer": 4,
+          "explanation": "Large v waves are characteristic of tricuspid regurgitation. During ventricular systole, blood flows backward into the right atrium through the incompetent tricuspid valve, producing an abnormally large v wave."
+        },
+        {
+          "id": "emq-cardio-1-q5",
+          "stem": "A 48-year-old man presents with progressive peripheral oedema, ascites and raised JVP. His JVP rises rather than falls during inspiration. Cardiac examination suggests impaired right ventricular filling due to a restrictive pericardial process.",
+          "correctAnswer": 0,
+          "explanation": "Kussmaul's sign is a paradoxical rise or failure of the JVP to fall during inspiration. It occurs when the right heart cannot accommodate increased venous return, classically in constrictive pericarditis, restrictive cardiomyopathy and right ventricular infarction."
+        }
+      ]
+    }
+
+  ],
   "sbaArray": [
     {
       "stem": "A 22-year-old man presents with fever, night sweats, and malaise for 3 weeks. Examination reveals a pansystolic murmur at the cardiac apex. He is an intravenous drug user. Which of the following cardiac structures is most likely affected?",

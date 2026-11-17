@@ -74,6 +74,11 @@ nav {
   color: #D1FF88;
 }
 
+.practice-info p {
+  color: #FF8321;
+  font-size: clamp(12px, 3.7vw, 14px);
+}
+
 @media (min-width: 768px) {
   nav {
     gap: 5%;

@@ -2,14 +2,58 @@ import { playground, header } from './parentele.js';
 import { showNavigation } from './navigation.js';
 import {getMetaData, getModule} from '../util/api.js';
 import {startQuiz} from './quizcard.js';
-import {informUser} from './popup.js';
+import {informUser, showExitConfirmation} from './popup.js';
+import { createExamPaper } from '/exam/examengine.js';
 
-let homeState;
+const metaData = await getMetaData();
+if (!metaData) informUser("Something went wrong! \nPlease Refresh...");
+
+let homeState = {
+    state: null,
+    examActive: false,
+    examResultsUI: null,
+    stopTimer: null
+};
+
+let toggleExitDialog = null;
+let dialogOpen = false;
 
 function handleBackAction() {
-    if(homeState == 'practice') showHomepage();
-    showNavigation();
+
+    if (homeState.state === 'practice') {
+        showHomepage();
+        showNavigation();
+        return;
+    }
+    
+    if (homeState.state === 'exam' && homeState.examResultsUI && homeState.examResultsUI.isExpanded) {
+        homeState.examResultsUI.fold();
+        history.pushState({ exam: true }, '', location.href);
+        return;
+    }
+
+    if (homeState.state === 'exam' && homeState.examActive) {
+        if (!dialogOpen) {
+            if (!toggleExitDialog) {
+                toggleExitDialog = showExitConfirmation(() => {
+                    toggleExitDialog = null;
+                    dialogOpen = false;
+                    exitExam();
+                });
+            }
+            toggleExitDialog();
+            dialogOpen = true;
+        } else {
+            toggleExitDialog();
+            dialogOpen = false;
+        }
+        
+        history.pushState({ exam: true }, '', location.href);
+        return;
+    }
+    exitExam();
 }
+
 
 const homepage = document.createElement('div');
 
@@ -66,7 +110,7 @@ function changeStyle(button) {
 }
 
 let isExamToggled = false;
-let isPracticeToggled = false;
+let examChoice = "Surgery";
 
 let eventsConnected = false;
 let choiceOfPractice = "Surgery";
@@ -75,39 +119,57 @@ let isPracticeEnteriesAttached = false;
 function toggleExamCustomize(button) {
     if (!isExamToggled) {
         changeStyle(button);
-        button.textContent = "Medicine";
-        console.log("Medicine");
+        examChoice = "Medicine";
+        button.textContent = examChoice;
     }else{
         button.removeAttribute('style');
-        button.textContent = "Surgery";
-        console.log("Surgery");
+        examChoice = "Surgery";
+        button.textContent = examChoice;
     }
     
     isExamToggled = !isExamToggled;
 }
 
-function togglePracticeCustomize(button) {
-    if (!isPracticeToggled) {
-        changeStyle(button);
-        button.textContent = "Medicine";
-        console.log("Medicine");
-    } else {
-        button.removeAttribute('style');
-        button.textContent = "Surgery";
-        console.log("Surgery");
-    }
-    
-    isPracticeToggled = !isPracticeToggled;
+function exitExam() {
+    homeState.examResultsUI?.close();
+    homeState.state = "";
+    homeState.examActive = false;
+    showHomepage();
+    showNavigation();
+    window.removeEventListener('popstate', handleBackAction);
+    history.back();
 }
+
+let onStarting = false;
 
 let callbacks = {
     
     "exam-entry":async (e, button) => {
-        informUser("Feature Under Development..!");
+        informUser("Starting Exam...");
+        button.classList.add('active');
+        onStarting = true;
+        const examPaper = await createExamPaper(examChoice, metaData);
+        if(examPaper) {
+            setTimeout(() => {
+                button.classList.remove('active');
+                homeState.stopTimer = attachExamHeader(startQuiz(examPaper, "exam"));
+                homeState.state = "exam";
+                onStarting = false;
+                homeState.examActive = true;
+                window.addEventListener('popstate', handleBackAction);
+                history.pushState({ exam: true }, "", location.href);
+            }, 1300);
+        }else {
+            informUser("Error occured! \n Please try again...");
+            setTimeout(() => {
+                button.classList.remove('active');
+                onStarting = false;
+            }, 1000);
+        }
     },
     
     "exam-customize": (e, button) => {
-        informUser("Feature Under Development..!");
+        toggleExamCustomize(button);
     }
     
 };
@@ -128,6 +190,7 @@ function connectHomepageEvents(callbacks = {}) {
     const practiceChoice = homepage.querySelector('#practice-choice');
     
     eventParent.addEventListener("click", event => {
+        if(onStarting) return;
         const button = event.target.closest("button[data-action]");
         
         if (!button || !homepage.contains(button)) return;
@@ -138,6 +201,7 @@ function connectHomepageEvents(callbacks = {}) {
     
     pressPracticeChoice();
     practiceChoice.addEventListener("click", event => {
+        if(onStarting) return;
         const button = event.target.closest("button[data-batch]");
         
         if(!button || !homepage.contains(button)) return;
@@ -176,17 +240,77 @@ function attachPracticeHeader(module, type) {
     header.replaceChildren(container);
 }
 
+
+function attachExamHeader(terminate) {
+    const container = document.createElement('div');
+    container.className = 'practice-header';
+    
+    container.innerHTML = `
+            <h3>EXAM</h3>
+            <div class="practice-info">
+                <p>Remaining Time<p>
+                <h5>00:00:00</h5>
+            </div>
+        `;
+    
+    header.replaceChildren(container);
+    
+    const startTime = Date.now();
+    const duration = 2 * 60 * 60 * 1000;
+    const targetTime = startTime + duration;
+
+    let lastSecond = null;
+
+    const interval = setInterval(() => {
+        const remaining = Math.max(0, targetTime - Date.now());
+
+        // Convert remaining milliseconds to seconds
+        const totalSeconds = Math.ceil(remaining / 1000);
+
+        // Only update when the second changes
+        if (totalSeconds !== lastSecond) {
+            lastSecond = totalSeconds;
+
+            const hours = Math.floor(totalSeconds / 3600);
+            const minutes = Math.floor((totalSeconds % 3600) / 60);
+            const seconds = totalSeconds % 60;
+
+            container.innerHTML = `
+                <h3>EXAM</h3>
+                <div class="practice-info">
+                    <p>Remaining Time<p>
+                    <h5>${hours.toString().padStart(2, "0") + ":" + minutes.toString().padStart(2, "0") + ":" + seconds.toString().padStart(2, "0")}</h5>
+                </div>
+            `;
+        }
+
+        // Stop when time expires
+        if (remaining === 0) {
+            terminate();
+            clearInterval(interval);
+        }
+    }, 100);
+    return () => clearInterval(interval);
+}
+
+
 function connectPracticeEntryEvents() {
     const practiceContents =
     homepage.querySelector(".practice-contents");
     
     practiceContents.addEventListener('click', async (e) => {
+        if(onStarting) return;
         const button = e.target.closest('button[data-module][data-type]');
         
         if(!button || !practiceContents.contains(button)) return;
         
         const module = button.dataset.module;
         const type = button.dataset.type;
+        
+        if(metaData[choiceOfPractice][module][type] == 0) {
+            informUser(`There's no ${type.toUpperCase()}'s yet.`);
+            return;
+        }
         
         const parent = button.closest('.practice-entry-points');
         
@@ -203,26 +327,16 @@ function connectPracticeEntryEvents() {
             informUser("Module isn't set yet!");
             return;
         }
-        
-        if(type == "emq") {
-            if(data.emqArray.length == 0) {
-                informUser("There's no EMQ yet.");
-                return;
-            }
-            data.sbaArray = null;
+        onStarting = true;
+        if(type == "emq") data.sbaArray = null;
+            else if (type == "sba") data.emqArray = null;
             
-        }else if (type == "sba") {
-            if(data.sbaArray.length == 0) {
-                informUser("There's no SBA yet.");
-                return;
-            }
-            data.emqArray = null;
-        }
         setTimeout(() => {
+            onStarting = false;
             attachPracticeHeader(module, type);
             startQuiz(data, "practice");
-            homeState = "practice";
-            history.pushState(null, "", "");
+            homeState.state = "practice";
+            history.pushState({mode: "practice"}, "", "");
             window.addEventListener('popstate', handleBackAction);
         }, 1000);
     });
@@ -233,9 +347,6 @@ async function displayPracticeEntries(batch) {
     homepage.querySelector(".practice-contents");
 
   practiceContents.replaceChildren();
-
-  const metaData = await getMetaData();
-  if (!metaData) return;
 
   const batchOfChoice = metaData[batch];
   if (!batchOfChoice) return;
@@ -286,7 +397,7 @@ async function displayPracticeEntries(batch) {
   });
 }
 
-export async function showHomepage() {
+async function showHomepage() {
     playground.replaceChildren(homepage);
     
     if (!eventsConnected) {
@@ -295,3 +406,5 @@ export async function showHomepage() {
         eventsConnected = true;
     }
 }
+
+export {homeState, showHomepage};

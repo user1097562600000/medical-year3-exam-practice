@@ -1,7 +1,11 @@
 {
   "Medicine": {
-    "Cardiovascular": {
+    "Ethics": {
       "emq": 0,
+      "sba": 1
+    },
+    "Cardiovascular": {
+      "emq": 1,
       "sba": 1
     },
     "Respiratory": {
@@ -36,27 +40,27 @@
       "emq": 0,
       "sba": 1
     },
-    "Ethics": {
-      "emq": 0,
-      "sba": 1
-    },
     "Rehabilitation": {
       "emq": 0,
       "sba": 1
     }
   },
   "Surgery": {
+    "Sur Ethics": {
+      "emq": 0,
+      "sba": 3
+    },
     "Principles": {
       "emq": 0,
       "sba": 19
     },
-    "Head & Neck": {
-      "emq": 0,
-      "sba": 16
-    },
     "Breast": {
       "emq": 0,
       "sba": 11
+    },
+    "Head & Neck": {
+      "emq": 0,
+      "sba": 16
     },
     "Thorax": {
       "emq": 0,
@@ -68,11 +72,7 @@
     },
     "Pelvic": {
       "emq": 0,
-      "sba": 14
-    },
-    "Perianal": {
-      "emq": 0,
-      "sba": 7
+      "sba": 21
     },
     "Vascular": {
       "emq": 0,
