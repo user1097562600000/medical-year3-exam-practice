@@ -45,7 +45,6 @@
         }
       ]
     }
-
   ],
   "sbaArray": [
     {
@@ -60,6 +59,19 @@
       "correctAnswer": 1,
       "explanation": "A pansystolic murmur heard best at the cardiac apex suggests mitral regurgitation, indicating mitral valve involvement. However, intravenous drug use classically predisposes to tricuspid valve infective endocarditis, so the clinical clues are potentially conflicting.",
       "id": "sba-Cardiovascular-1"
+    },
+    {
+      "stem": "A 65-year-old man with longstanding hypertension presents with sudden-onset severe tearing chest pain radiating to the back. CT angiography confirms an aortic dissection. Which layer of the aortic wall is initially torn, allowing blood to enter and separate the wall layers?",
+      "options": [
+        "Tunica adventitia",
+        "Tunica media",
+        "Tunica intima",
+        "Vasa vasorum",
+        "External elastic lamina"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Aortic dissection classically begins with a tear in the tunica intima, allowing blood under high pressure to enter the aortic wall and dissect through the media, creating a false lumen. The tunica media is the layer that becomes separated during propagation of the dissection.",
+      "id": "sba-Cardiovascular-2"
     }
   ]
 }

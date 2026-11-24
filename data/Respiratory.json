@@ -1,5 +1,51 @@
 {
-  "emqArray": [],
+  "emqArray": [
+    {
+      "options": [
+        "Tension pneumothorax",
+        "Idiopathic pulmonary fibrosis",
+        "Bronchiectasis",
+        "Pulmonary tuberculosis",
+        "Chronic obstructive pulmonary disease (COPD)",
+        "Pleural effusion",
+        "Pulmonary embolism",
+        "Acute severe asthma"
+      ],
+      "questions": [
+        {
+          "stem": "A 67-year-old man with a 40-pack-year smoking history presents with progressive breathlessness and chronic cough. Spirometry shows an FEV1 of 45% predicted, FVC of 78% predicted and an FEV1/FVC ratio of 0.48. The airflow obstruction is not fully reversible after bronchodilator administration. What is the most likely diagnosis?",
+          "correctAnswer": 4,
+          "explanation": "COPD is characterized by persistent airflow obstruction that is not fully reversible. The reduced FEV1/FVC ratio confirms an obstructive ventilatory defect. Smoking is the major risk factor, and an FEV1 of 45% predicted indicates substantial airflow limitation.",
+          "id": "emq-resp-1"
+        },
+        {
+          "stem": "A 64-year-old woman presents with gradually progressive exertional dyspnoea and a persistent dry cough. Pulmonary function testing reveals reduced FVC, reduced total lung capacity and a preserved FEV1/FVC ratio. HRCT demonstrates bilateral basal subpleural reticular opacities and honeycombing. What is the most likely diagnosis?",
+          "correctAnswer": 1,
+          "explanation": "Idiopathic pulmonary fibrosis produces a restrictive ventilatory defect, characterized by reduced lung volumes with a preserved or increased FEV1/FVC ratio. Basal and subpleural reticulation with honeycombing on HRCT is characteristic of usual interstitial pneumonia, the typical radiological pattern of IPF.",
+          "id": "emq-resp-2"
+        },
+        {
+          "stem": "A 42-year-old woman develops sudden-onset breathlessness and pleuritic chest pain five days after undergoing major abdominal surgery. Her oxygen saturation is 89%, heart rate is 125/min and respiratory rate is 30/min. Arterial blood gas analysis shows respiratory alkalosis. Which diagnosis is most likely?",
+          "correctAnswer": 6,
+          "explanation": "Pulmonary embolism should be suspected in a postoperative patient with sudden dyspnoea, pleuritic chest pain, tachycardia and hypoxaemia. Hyperventilation commonly produces respiratory alkalosis. Recent major surgery increases the risk of venous thromboembolism.",
+          "id": "emq-resp-3"
+        },
+        {
+          "stem": "A 28-year-old man presents with a three-week history of fever, night sweats, weight loss and persistent cough. Chest radiography demonstrates right upper-lobe cavitation. Which diagnosis is most likely?",
+          "correctAnswer": 3,
+          "explanation": "Pulmonary tuberculosis commonly presents with a prolonged cough, fever, night sweats and weight loss. Post-primary pulmonary TB frequently affects the upper lobes and may produce cavitary lesions. Sputum molecular testing and microbiological examination are required for confirmation.",
+          "id": "emq-resp-4"
+        },
+        {
+          "stem": "A 25-year-old man develops sudden severe breathlessness following a penetrating chest injury. Examination reveals hypotension, distended neck veins, absent breath sounds on the right and tracheal deviation to the left. What is the most likely diagnosis?",
+          "correctAnswer": 0,
+          "explanation": "Tension pneumothorax occurs when air accumulates under pressure in the pleural cavity, causing lung collapse and mediastinal displacement. Reduced venous return leads to obstructive shock, producing hypotension and distended neck veins. It is a clinical emergency requiring immediate decompression without waiting for imaging.",
+          "id": "emq-resp-5"
+        }
+      ],
+      "id": "emq-Respiratory-1"
+    }
+  ],
   "sbaArray": [
     {
       "stem": "A patient presents with suspected pneumonia. Which of the following findings indicates lung consolidation rather than bronchitis?",
@@ -26,6 +72,188 @@
       "correctAnswer": 3,
       "explanation": "Streptococcus pneumoniae is the classic cause of community-acquired lobar pneumonia. The acute onset of high fever, chills, productive cough with rusty sputum, pleuritic chest pain, and lobar consolidation strongly supports pneumococcal pneumonia. Legionella may cause severe pneumonia but is more often associated with features such as gastrointestinal symptoms, confusion, and hyponatraemia.",
       "id": "sba-Respiratory-2"
+    },
+    {
+      "stem": "A 58-year-old man presents with progressive exertional dyspnoea and a dry cough. Auscultation reveals bilateral fine, late-inspiratory crackles at the lung bases. Which mechanism most likely produces these sounds?",
+      "options": [
+        "Sudden opening of previously collapsed small airways",
+        "Mucus vibrating within large bronchi",
+        "Inflamed pleural surfaces rubbing together",
+        "Narrowing of conducting airways",
+        "Turbulent airflow through the larynx"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Fine late-inspiratory crackles are commonly produced by the sudden opening of small airways that have been narrowed or closed, particularly in interstitial lung disease and pulmonary fibrosis.",
+      "id": "sba-Respiratory-3"
+    },
+    {
+      "stem": "A 45-year-old patient with asthma has widespread polyphonic wheezing on auscultation. What does the term polyphonic indicate?",
+      "options": [
+        "The sound occurs only during inspiration",
+        "The sound disappears after coughing",
+        "A single pitch is heard over one lung region",
+        "Several different pitches are heard simultaneously",
+        "The sound is produced by pleural surfaces"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Polyphonic wheezing consists of multiple pitches produced by airflow through several narrowed airways of different calibres. It is characteristic of generalized airway obstruction, such as asthma.",
+      "id": "sba-Respiratory-4"
+    },
+    {
+      "stem": "A 60-year-old smoker has a low-pitched, continuous snoring sound over both lung fields. The sound becomes much quieter after coughing. What is the most likely respiratory sound?",
+      "options": [
+        "Fine crackles",
+        "Stridor",
+        "Pleural friction rub",
+        "Rhonchi",
+        "Coarse inspiratory crackles"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Rhonchi are low-pitched, continuous sounds commonly associated with secretions or partial obstruction in larger airways. Their intensity may change or disappear after coughing as secretions move.",
+      "id": "sba-Respiratory-5"
+    },
+    {
+      "stem": "A child suddenly develops respiratory distress while eating peanuts. A harsh, high-pitched sound is heard predominantly during inspiration. Which anatomical region is most likely obstructed?",
+      "options": [
+        "Alveolar spaces",
+        "Peripheral bronchioles",
+        "Extrathoracic upper airway",
+        "Pleural cavity",
+        "Pulmonary interstitium"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Inspiratory stridor usually indicates obstruction of the extrathoracic upper airway, such as the larynx or cervical trachea. Sudden onset during eating raises concern for an inhaled foreign body and requires emergency assessment.",
+      "id": "sba-Respiratory-6"
+    },
+    {
+      "stem": "A patient with pleuritic chest pain has a localized grating sound during both inspiration and expiration. It persists after coughing. What is its most likely origin?",
+      "options": [
+        "Narrowed small airways",
+        "Fluid within the alveoli",
+        "Inflamed visceral and parietal pleura rubbing together",
+        "Mucus within the bronchi",
+        "Vibration of the vocal cords"
+      ],
+      "correctAnswer": 2,
+      "explanation": "A pleural friction rub occurs when inflamed visceral and parietal pleural surfaces rub against each other during respiratory movement. It is often localized, grating or creaking, and does not usually disappear after coughing.",
+      "id": "sba-Respiratory-7"
+    },
+    {
+      "stem": "A patient has a persistent localized monophonic wheeze over the right upper chest. Which diagnosis should be particularly considered?",
+      "options": [
+        "Generalized pleuritis",
+        "Endobronchial tumour",
+        "Bilateral pulmonary oedema",
+        "Diffuse pulmonary fibrosis",
+        "Generalized bronchial asthma"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A localized monophonic wheeze suggests focal airway narrowing or obstruction. An endobronchial tumour or inhaled foreign body should be considered. In contrast, asthma commonly produces widespread polyphonic wheezing.",
+      "id": "sba-Respiratory-8"
+    },
+    {
+      "stem": "A patient with acute left ventricular failure develops bilateral basal crackles on auscultation. Which mechanism best explains this finding?",
+      "options": [
+        "Pulmonary interstitial and alveolar fluid accumulation",
+        "Dynamic collapse of the trachea",
+        "Inflammation of pleural surfaces",
+        "Bronchial smooth muscle contraction",
+        "Mucus accumulation in the upper airway"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Left ventricular failure increases pulmonary venous and capillary hydrostatic pressure, causing fluid to accumulate in the pulmonary interstitium and alveoli. This produces crackles, often initially at the lung bases.",
+      "id": "sba-Respiratory-9"
+    },
+    {
+      "stem": "Which respiratory sound is most likely to occur in a patient with severe upper airway obstruction and may be audible without a stethoscope?",
+      "options": [
+        "Pleural friction rub",
+        "Stridor",
+        "Rhonchi",
+        "Fine crackles",
+        "Vesicular breath sounds"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Stridor is a harsh, high-pitched sound caused by turbulent airflow through a narrowed upper airway. Severe stridor may be audible without a stethoscope and indicates potentially life-threatening airway obstruction.",
+      "id": "sba-Respiratory-10"
+    },
+    {
+      "stem": "A 68-year-old man presents with progressive exertional dyspnoea and a persistent dry cough over 2 years. HRCT demonstrates bilateral basal and subpleural reticular opacities, traction bronchiectasis and honeycombing. What is the most likely diagnosis?",
+      "options": [
+        "Sarcoidosis",
+        "Idiopathic pulmonary fibrosis",
+        "Hypersensitivity pneumonitis",
+        "Asbestosis",
+        "Non-specific interstitial pneumonia"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Idiopathic pulmonary fibrosis typically affects older adults and causes gradually progressive exertional dyspnoea and dry cough. The characteristic HRCT pattern is usual interstitial pneumonia (UIP), with basal and subpleural reticulation, traction bronchiectasis and honeycombing.",
+      "id": "sba-Respiratory-11"
+    },
+    {
+      "stem": "A 45-year-old bird breeder develops recurrent episodes of fever, cough and breathlessness, particularly after cleaning bird cages. HRCT demonstrates mosaic attenuation, air trapping and centrilobular nodules. What is the most likely diagnosis?",
+      "options": [
+        "Idiopathic pulmonary fibrosis",
+        "Sarcoidosis",
+        "Hypersensitivity pneumonitis",
+        "Asbestosis",
+        "COPD"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Hypersensitivity pneumonitis is an immune-mediated inflammatory lung disease caused by repeated inhalation of environmental antigens. Bird proteins are a classic trigger. Mosaic attenuation, air trapping and ill-defined centrilobular nodules are characteristic HRCT findings.",
+      "id": "sba-Respiratory-12"
+    },
+    {
+      "stem": "A 38-year-old woman presents with fatigue, dry cough and progressive dyspnoea. Chest X-ray demonstrates bilateral hilar lymphadenopathy. Blood investigations reveal hypercalcaemia. What is the most likely diagnosis?",
+      "options": [
+        "Tuberculosis",
+        "Sarcoidosis",
+        "Idiopathic pulmonary fibrosis",
+        "Hypersensitivity pneumonitis",
+        "Asbestosis"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Sarcoidosis is a multisystem granulomatous disease that commonly affects the lungs and intrathoracic lymph nodes. Bilateral hilar lymphadenopathy is a classic radiological finding. Activated macrophages in granulomas produce excess calcitriol, increasing intestinal calcium absorption and potentially causing hypercalcaemia.",
+      "id": "sba-Respiratory-13"
+    },
+    {
+      "stem": "A 62-year-old former shipyard worker presents with progressive dyspnoea. HRCT demonstrates basal subpleural pulmonary fibrosis and bilateral pleural plaques. Which is the most likely diagnosis?",
+      "options": [
+        "Idiopathic pulmonary fibrosis",
+        "Silicosis",
+        "Sarcoidosis",
+        "Asbestosis",
+        "Hypersensitivity pneumonitis"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Asbestosis results from prolonged occupational exposure to asbestos fibres. It produces lower-zone interstitial fibrosis and is strongly associated with pleural plaques, which are characteristic markers of previous asbestos exposure.",
+      "id": "sba-Respiratory-14"
+    },
+    {
+      "stem": "A 52-year-old woman with systemic sclerosis develops progressive breathlessness. HRCT demonstrates bilateral ground-glass opacities and fine reticulation, predominantly in the lower zones, with relative subpleural sparing and little honeycombing. Which histological pattern is most likely?",
+      "options": [
+        "Usual interstitial pneumonia",
+        "Non-specific interstitial pneumonia",
+        "Sarcoidosis",
+        "Hypersensitivity pneumonitis",
+        "Asbestosis"
+      ],
+      "correctAnswer": 1,
+      "explanation": "NSIP is commonly associated with connective tissue diseases, particularly systemic sclerosis. HRCT typically shows bilateral ground-glass opacities and fine reticulation with lower-zone predominance and relative subpleural sparing. Honeycombing is generally less prominent than in UIP.",
+      "id": "sba-Respiratory-15"
+    },
+    {
+      "stem": "Which histopathological finding is most characteristic of pulmonary sarcoidosis?",
+      "options": [
+        "Caseating granulomas",
+        "Non-caseating granulomas",
+        "Diffuse alveolar damage",
+        "Extensive collagen deposition without granulomas",
+        "Hyaline membrane formation"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Sarcoidosis is characterized by non-caseating granulomas consisting of organized collections of epithelioid macrophages and multinucleated giant cells. Caseating granulomas are more characteristic of tuberculosis, although granuloma appearance alone cannot definitively distinguish the two.",
+      "id": "sba-Respiratory-16"
     }
   ]
 }

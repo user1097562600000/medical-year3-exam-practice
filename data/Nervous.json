@@ -13,6 +13,71 @@
       "correctAnswer": 4,
       "explanation": "A definite sensory level, accompanied by bilateral lower-limb weakness and sensory loss below a particular level of the trunk, strongly suggests a spinal cord lesion. The umbilical region approximately corresponds to the T10 dermatome. Muscle and neuromuscular junction disorders do not cause sensory loss, while peripheral neuropathy usually produces a distal or nerve-distribution pattern rather than a clear truncal sensory level.",
       "id": "sba-Nervous-1"
+    },
+    {
+      "stem": "A 65-year-old man develops sudden right-sided weakness. Examination reveals increased muscle tone, brisk deep tendon reflexes and an extensor plantar response on the right. Which anatomical site is most likely responsible?",
+      "options": [
+        "Right anterior horn cells",
+        "Right peripheral motor nerve",
+        "Left corticospinal pathway above the pyramidal decussation",
+        "Right neuromuscular junction",
+        "Right dorsal root"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The combination of spasticity, hyperreflexia and an extensor plantar response indicates an upper motor neuron lesion. Above the pyramidal decussation, corticospinal fibres control the contralateral side, so a left-sided lesion produces right-sided weakness.",
+      "id": "sba-Nervous-2"
+    },
+    {
+      "stem": "A patient presents with progressive wasting of the intrinsic muscles of the hand, visible fasciculations and absent upper-limb reflexes. Which structure is most likely affected?",
+      "options": [
+        "Primary motor cortex",
+        "Posterior limb of internal capsule",
+        "Lateral corticospinal tract",
+        "Anterior horn cells",
+        "Dorsal column"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Anterior horn cells contain lower motor neuron cell bodies. Their destruction causes denervation, producing muscle wasting, fasciculations, weakness and reduced or absent reflexes.",
+      "id": "sba-Nervous-3"
+    },
+    {
+      "stem": "A patient sustains a right-sided spinal cord lesion at the T8 level involving the lateral corticospinal tract. Which motor finding is most likely?",
+      "options": [
+        "Left upper motor neuron weakness below T8",
+        "Right upper motor neuron weakness below T8",
+        "Right lower motor neuron weakness in the face",
+        "Left lower motor neuron weakness below T8",
+        "Bilateral isolated facial weakness"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Corticospinal fibres have already crossed at the pyramidal decussation in the lower medulla before entering the spinal cord. Therefore, a right-sided spinal cord lesion produces ipsilateral upper motor neuron weakness below the level of the lesion.",
+      "id": "sba-Nervous-4"
+    },
+    {
+      "stem": "Which clinical finding most strongly supports an upper motor neuron lesion rather than a lower motor neuron lesion?",
+      "options": [
+        "Fasciculations",
+        "Marked denervation atrophy",
+        "Absent tendon reflexes",
+        "Extensor plantar response",
+        "Flaccid paralysis"
+      ],
+      "correctAnswer": 3,
+      "explanation": "An extensor plantar response (positive Babinski sign) indicates corticospinal tract dysfunction in adults and strongly supports an upper motor neuron lesion. The other findings are more characteristic of lower motor neuron damage.",
+      "id": "sba-Nervous-5"
+    },
+    {
+      "stem": "A patient with a severe acute spinal cord injury initially develops flaccid paralysis and absent tendon reflexes below the level of injury. Several weeks later, spasticity, brisk knee jerks and an extensor plantar response develop. What best explains this change?",
+      "options": [
+        "Conversion of an upper motor neuron lesion into a lower motor neuron lesion",
+        "Spinal shock followed by the development of upper motor neuron signs",
+        "Recovery of the peripheral nerves",
+        "Development of neuromuscular junction disease",
+        "Progressive destruction of sensory neurons"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Acute spinal cord injury can initially produce spinal shock, characterized by flaccidity and absent reflexes below the lesion. As spinal shock resolves, loss of descending inhibitory influences becomes apparent, producing spasticity, hyperreflexia and extensor plantar responses.",
+      "id": "sba-Nervous-6"
     }
   ]
 }

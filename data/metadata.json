@@ -6,11 +6,11 @@
     },
     "Cardiovascular": {
       "emq": 1,
-      "sba": 1
+      "sba": 2
     },
     "Respiratory": {
-      "emq": 0,
-      "sba": 2
+      "emq": 1,
+      "sba": 16
     },
     "Abdominal": {
       "emq": 0,
@@ -22,7 +22,7 @@
     },
     "Nervous": {
       "emq": 0,
-      "sba": 1
+      "sba": 6
     },
     "Infection": {
       "emq": 0,
