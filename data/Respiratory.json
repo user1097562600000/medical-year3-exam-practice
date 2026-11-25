@@ -254,6 +254,32 @@
       "correctAnswer": 1,
       "explanation": "Sarcoidosis is characterized by non-caseating granulomas consisting of organized collections of epithelioid macrophages and multinucleated giant cells. Caseating granulomas are more characteristic of tuberculosis, although granuloma appearance alone cannot definitively distinguish the two.",
       "id": "sba-Respiratory-16"
+    },
+    {
+      "stem": "During chest auscultation of a patient with suspected pulmonary pathology, high-pitched breath sounds are heard with a distinct pause between inspiration and expiration. The expiratory phase is longer than the inspiratory phase. Which type of breath sound is being described?",
+      "options": [
+        "Normal vesicular breath sounds",
+        "Reduced vesicular breath sounds due to pleural effusion",
+        "Bronchial breath sounds",
+        "Reduced vesicular breath sounds due to COPD",
+        "Absent breath sounds due to complete airway collapse"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Bronchial breath sounds are characteristically high-pitched and tubular, with expiration longer than inspiration and a distinct pause between the two phases. They are normally heard over the trachea but are abnormal over peripheral lung fields, where they may indicate lung consolidation.",
+      "id": "sba-Respiratory-17"
+    },
+    {
+      "stem": "A 68-year-old man presents with fever, productive cough and breathlessness. On assessment, he is confused, his respiratory rate is 32 breaths/min, blood pressure is 88/58 mmHg, and blood urea is 8.5 mmol/L. Which CURB-65 score does he have?",
+      "options": [
+        "2 points – intermediate severity",
+        "3 points – high severity",
+        "4 points – high severity",
+        "5 points – high severity",
+        "1 point – low severity"
+      ],
+      "correctAnswer": 3,
+      "explanation": "He scores one point for each of the five CURB-65 criteria: confusion, urea above 7 mmol/L, respiratory rate at least 30/min, low blood pressure (systolic below 90 mmHg or diastolic 60 mmHg or less), and age at least 65 years. His total is 5/5, indicating high-severity pneumonia and a need for urgent hospital assessment and consideration of critical care.",
+      "id": "sba-Respiratory-18"
     }
   ]
 }

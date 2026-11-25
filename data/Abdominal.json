@@ -13,6 +13,19 @@
       "correctAnswer": 1,
       "explanation": "Jaundice, spider naevi, and ascites are characteristic features of decompensated chronic liver disease. Cirrhosis causes hepatic architectural distortion and increased intrahepatic vascular resistance, leading to portal hypertension and ascites. Impaired hepatic function also contributes to jaundice.",
       "id": "sba-Abdominal-1"
+    },
+    {
+      "stem": "A 52-year-old man reports progressively worsening dysphagia. Initially, he has difficulty swallowing solid food, but over time, swallowing liquids also becomes difficult. Which diagnosis and underlying mechanism best explain this presentation?",
+      "options": [
+        "Achalasia cardia due to failure of lower oesophageal sphincter relaxation",
+        "Carcinoma of the oesophagus causing progressive mechanical obstruction",
+        "Pseudobulbar palsy due to bilateral upper motor neuron lesions",
+        "External oesophageal compression due to left atrial enlargement",
+        "Bulbar palsy due to lower motor neuron lesions affecting the medulla"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Progressive dysphagia beginning with solids and later involving liquids is characteristic of a progressively narrowing mechanical obstruction, such as oesophageal carcinoma. As the lumen becomes increasingly narrowed, even liquids eventually become difficult to swallow.",
+      "id": "sba-Abdominal-2"
     }
   ]
 }

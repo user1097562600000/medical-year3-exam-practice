@@ -13,6 +13,58 @@
       "correctAnswer": 0,
       "explanation": "In an older adult with fatigue and recurrent falls, a comprehensive medication review is appropriate to identify adverse drug effects, drug interactions, orthostatic hypotension, and potentially inappropriate prescribing. Amlodipine may contribute to hypotension in some patients, but its discontinuation should depend on clinical assessment. Metformin alone has a low risk of hypoglycaemia, so it should not automatically be stopped for this reason.",
       "id": "sba-Geriatric-1"
+    },
+    {
+      "stem": "An 84-year-old woman living in a residential care facility has recurrent episodes of urinary leakage. She has severe osteoarthritis, poor mobility and mild cognitive impairment. She recognizes the need to urinate and has no urgency, dysuria or difficulty emptying her bladder. Her post-void residual volume is normal. What is the most likely type of urinary incontinence?",
+      "options": [
+        "Stress urinary incontinence",
+        "Urge urinary incontinence",
+        "Overflow urinary incontinence",
+        "Functional urinary incontinence",
+        "Continuous urinary incontinence"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Functional urinary incontinence occurs when an older person cannot reach or use the toilet in time because of physical, cognitive or environmental barriers, despite relatively preserved bladder function. Severe osteoarthritis and impaired mobility are important contributing factors. A normal post-void residual makes overflow incontinence less likely.",
+      "id": "sba-Geriatric-2"
+    },
+    {
+      "stem": "A 76-year-old woman presents with brief episodes of vertigo triggered by lying on her affected ear. Benign paroxysmal positional vertigo (BPPV) is suspected. Before performing the Dix–Hallpike maneuver, which clinical step is most important in this older patient?",
+      "options": [
+        "Prescribe betahistine or prochlorperazine to prevent maneuver-induced nystagmus",
+        "Arrange an immediate brain MRI to exclude endolymph abnormalities",
+        "Assess for central neurological red flags and check cervical spine mobility and tolerance before positioning",
+        "Avoid all positional maneuvers in patients over 70 years because nystagmus is always pathological",
+        "Prescribe antibiotics for presumed middle ear infection before testing"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Before positional testing, assess for features suggesting a central cause of vertigo, such as brainstem or cerebellar stroke, and check whether the patient can safely tolerate the required neck and trunk movements. Cervical spine disease, restricted mobility and musculoskeletal limitations may require modification or an alternative test. Routine imaging and vestibular suppressants are not prerequisites for diagnosing typical BPPV.",
+      "id": "sba-Geriatric-3"
+    },
+    {
+      "stem": "A 74-year-old man has experienced subtle memory difficulties over the past year but remains independent in basic activities of daily living (ADLs), including bathing, dressing, grooming, eating and mobility. During his geriatric cognitive assessment, the clinician performs a brief three-step screening test. Which combination of components is used in this test?",
+      "options": [
+        "Three-word registration, clock drawing and three-word recall",
+        "Serial sevens, object naming and ADL scoring",
+        "Clock drawing, MoCA total scoring and dementia risk-factor grading",
+        "Three-word recall, MMSE orientation and gait speed measurement",
+        "Immediate word repetition, delayed story recall and executive fluency"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The Mini-Cog consists of three-word registration, clock drawing and delayed three-word recall. It briefly assesses memory, visuospatial ability and executive function. It is a screening tool rather than a definitive diagnostic test for MCI or dementia.",
+      "id": "sba-Geriatric-4"
+    },
+    {
+      "stem": "A 71-year-old man reports increasing forgetfulness over the past year. He occasionally forgets recent conversations but continues to manage his finances, medications, shopping and household activities independently. Neurological examination is unremarkable. His Montreal Cognitive Assessment (MoCA) score is 23/30. Which is the most appropriate interpretation?",
+      "options": [
+        "Normal cognition because he remains independent in daily activities",
+        "Mild cognitive impairment is suspected and requires further clinical assessment",
+        "Alzheimer's disease is confirmed by a MoCA score below 26",
+        "Moderate dementia is established because his score is below 24",
+        "Delirium is the most likely diagnosis because his cognitive score is reduced"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A MoCA score of 23/30 is below the commonly used screening threshold of 26 and suggests possible cognitive impairment. His preserved independence in everyday activities makes mild cognitive impairment a consideration rather than established dementia. However, MoCA alone cannot diagnose MCI or determine its cause. Further clinical assessment, functional evaluation and investigation of potentially reversible causes are required.",
+      "id": "sba-Geriatric-5"
     }
   ]
 }

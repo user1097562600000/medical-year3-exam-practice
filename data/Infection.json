@@ -1,4 +1,44 @@
 {
   "emqArray": [],
-  "sbaArray": []
+  "sbaArray": [
+    {
+      "stem": "A 38-year-old man is newly diagnosed with HIV infection. He has no previous history of Pneumocystis jirovecii pneumonia (PCP) or toxoplasmosis, and his CD4+ T-cell count is above 350 cells/mm³. Which statement best reflects his immunological status and prognosis?",
+      "options": [
+        "A CD4+ count above 350 cells/mm³ indicates severe immunosuppression with an imminent risk of PCP",
+        "A relatively preserved CD4+ count is generally associated with a better prognosis than advanced immunosuppression",
+        "Toxoplasmosis and PCP occur only when CD4+ counts exceed 500 cells/mm³",
+        "Amphotericin B and itraconazole are required as routine prophylaxis when CD4+ counts are above 350 cells/mm³",
+        "Oral candidiasis cannot occur unless the CD4+ count is above 350 cells/mm³"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A CD4+ count above 350 cells/mm³ indicates relatively preserved immune function compared with advanced HIV-related immunosuppression. A higher CD4+ count is generally associated with a lower risk of opportunistic infections and a better prognosis. However, prognosis also depends on viral load, antiretroviral treatment, adherence and other clinical factors.",
+      "id": "sba-Infection-1"
+    },
+    {
+      "stem": "A 75-year-old man living in a residential care facility presents with intense nocturnal itching and characteristic burrows. Scabies is confirmed. Which of the following agents should be avoided because of its potential toxicity, particularly in older adults?",
+      "options": [
+        "Permethrin 5% topical cream",
+        "Oral ivermectin",
+        "Lindane",
+        "Topical emollients and supportive skin care",
+        "Simultaneous treatment of close contacts"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Lindane should generally be avoided because it can cause neurotoxicity, including seizures, particularly when absorbed through the skin or used incorrectly. Older adults may be more vulnerable to adverse effects. Permethrin 5% is generally the preferred first-line treatment. Oral ivermectin is an alternative in appropriate patients, while close contacts should be treated simultaneously to prevent reinfestation.",
+      "id": "sba-Infection-2"
+    },
+    {
+      "stem": "A 28-year-old man presents with high fever, chills, rigors, abdominal pain, jaundice and a rapid fall in haemoglobin. Malaria is suspected and blood film microscopy is requested. Which statement best describes Plasmodium falciparum and its blood film diagnosis?",
+      "options": [
+        "It invades red blood cells of all ages, can cause cerebral malaria and recrudescence, and thin blood films help identify the Plasmodium species",
+        "It preferentially invades reticulocytes, causes slow haemolysis and produces characteristic alternate-day fever",
+        "It invades only mature red blood cells and cannot cause severe anaemia or cerebral complications",
+        "It is diagnosed exclusively using pan-specific aldolase because blood films cannot distinguish P. falciparum from P. vivax",
+        "It causes relapsing malaria through dormant liver hypnozoites and is best identified using thick films alone"
+      ],
+      "correctAnswer": 0,
+      "explanation": "P. falciparum can invade erythrocytes of all ages, allowing high parasitaemia and severe disease. Complications include cerebral malaria, severe haemolytic anaemia, jaundice and renal impairment. Recrudescence can occur when blood-stage parasites are not completely eradicated. Thick blood films are more sensitive for detecting malaria parasites, while thin films help identify the species and quantify parasitaemia.",
+      "id": "sba-Infection-3"
+    }
+  ]
 }

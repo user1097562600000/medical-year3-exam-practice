@@ -10,11 +10,11 @@
     },
     "Respiratory": {
       "emq": 1,
-      "sba": 16
+      "sba": 18
     },
     "Abdominal": {
       "emq": 0,
-      "sba": 1
+      "sba": 2
     },
     "Endocrine": {
       "emq": 0,
@@ -26,11 +26,11 @@
     },
     "Infection": {
       "emq": 0,
-      "sba": 0
+      "sba": 3
     },
     "Geriatric": {
       "emq": 0,
-      "sba": 1
+      "sba": 5
     },
     "Palliative": {
       "emq": 0,
